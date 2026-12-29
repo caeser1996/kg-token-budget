@@ -3,7 +3,7 @@ import sys,pickle,json,re,os,time;sys.path.insert(0,'code');from run import *;fr
 sh,ns,B,n=map(int,sys.argv[1:5]);z=DS('musique');R=pickle.load(open('work/res_musique.pkl','rb'))
 C=[('dense','passage'),('dense','sentence'),('graph-gpt','passage'),('graph-gpt','sentence'),('graph-gpt','triple_gpt'),('gold','passage')]
 qs=np.random.default_rng(1).permutation(R['test'])[:n]
-L=Llama('work/gguf/qwen1.5b.gguf',n_ctx=4096,n_threads=int(os.environ.get('TH','2')),n_batch=512,verbose=False,seed=0)
+L=Llama('work/gguf/qwen1.5b.gguf',n_ctx=4096,n_threads=int(os.environ.get('TH','2')),n_threads_batch=int(os.environ.get('TH','2')),n_batch=512,verbose=False,seed=0)
 SY='Answer the question using only the context. Reply with the shortest possible answer: a name, date, number or short phrase. No explanation.'
 def f1(p,g):
     p,g=norm(p).split(),norm(g).split();c=sum((Counter(p)&Counter(g)).values());return 2*c/(len(p)+len(g)) if c else 0.

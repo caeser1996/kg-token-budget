@@ -18,5 +18,8 @@ for d in musique 2wikimultihopqa hotpotqa; do
 done
 for u in triple_gpt triple_llama; do python code/embed.py musique $u; done
 python code/lossy.py | tee results/fidelity_musique.txt
-for d in musique 2wikimultihopqa hotpotqa; do python code/main.py $d | tee results/retrieval_$d.txt; done
-python code/stats.py musique 2wikimultihopqa hotpotqa | tee results/contrasts.txt
+for d in musique 2wikimultihopqa hotpotqa; do
+  python code/main.py $d
+  python code/report.py $d > results/retrieval_$d.txt
+  python code/stats.py $d > results/contrasts_$d.txt
+done

@@ -11,7 +11,7 @@ A hop counts as covered only if its answer appears in text that came from that h
 
 ## Status
 
-Work in progress. The MuSiQue retrieval results are complete; 2WikiMultiHopQA, HotpotQA and the question-answering test are still running.
+Work in progress. All retrieval results are complete; the question-answering test is still running.
 
 ## Fidelity of extracted triples (MuSiQue, 11,656 passages, 1,000 questions)
 
@@ -38,6 +38,10 @@ Share of questions with every hop covered, by maximum context tokens:
 | Graph | Triples | 3.9% | 12.4% | 22.9% | 31.1% | 39.1% |
 
 Graph and triples: GPT-4o-mini extraction. All configurations are in `results/retrieval_musique.txt`, and paired bootstrap intervals in `results/contrasts_musique.txt`.
+
+## Other datasets
+
+Only an LLM-free title-link graph was available for 2WikiMultiHopQA and HotpotQA. It changes chain coverage by less than 2 points against dense retrieval on both, so these datasets do not test the LLM-built graph. See `results/retrieval_2wikimultihopqa.txt` and `results/retrieval_hotpotqa.txt`.
 
 ## Reproduce
 
