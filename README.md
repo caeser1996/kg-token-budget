@@ -9,9 +9,12 @@ This repository compares graph-based and embedding-based retrieval for multi-hop
 
 A hop counts as covered only if its answer appears in text that came from that hop's gold supporting passage. Hyper-parameters are chosen on 300 development questions and results are reported on the other 700.
 
-## Status
+## Main findings
 
-Work in progress. All retrieval results are complete; the question-answering test is still running.
+- On MuSiQue, a graph built by a language model finds more complete evidence chains than dense retrieval at 512 tokens and above. With sentences as the unit, the gain is 3.4 points at 512 tokens and 11.7 at 2,048. At 128 tokens it is 2.1 points worse.
+- Triples do not compress the corpus. Across five extractors they take 2% to 34% more tokens than the passages they describe.
+- At 512 tokens, two reader models show no significant gain from graph retrieval, and disagree on whether triples or text give better answers.
+- One of those readers answers 28% of the questions with no context at all, so report a no-context baseline.
 
 ## Fidelity of extracted triples (MuSiQue, 11,656 passages, 1,000 questions)
 
@@ -42,6 +45,10 @@ Graph and triples: GPT-4o-mini extraction. All configurations are in `results/re
 ## Other datasets
 
 Only an LLM-free title-link graph was available for 2WikiMultiHopQA and HotpotQA. It changes chain coverage by less than 2 points against dense retrieval on both, so these datasets do not test the LLM-built graph. See `results/retrieval_2wikimultihopqa.txt` and `results/retrieval_hotpotqa.txt`.
+
+## Newer extractors and answers
+
+`results/newer_models` holds the triples that Haiku 5.5, Sonnet 5.6 and Opus 5.6 extracted from 97 passages, every answer missing from each extractor's triples, and Sonnet 5.6's answers to 100 questions. These were produced through an agent interface, from the blinded files that `code/frontier_prep.py` writes. `results/reader` holds the local reader's answers.
 
 ## Reproduce
 

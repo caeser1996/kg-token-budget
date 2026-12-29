@@ -1,0 +1,20 @@
+haiku passages 97 of 97
+sonnet passages 97 of 97
+opus passages 97 of 97
+passage        tokens 13048 rel 1.00 units/passage 1.0 hops 100.0 [100.0, 100.0] (n=102) chains 100.0 [100.0, 100.0] (n=40)
+sentence       tokens 14675 rel 1.12 units/passage 4.0 hops 99.0 [97.1, 100.0] (n=102) chains 97.5 [92.5, 100.0] (n=40)
+triple_gpt     tokens 13351 rel 1.02 units/passage 12.4 hops 91.2 [85.3, 96.1] (n=102) chains 77.5 [65.0, 90.0] (n=40)
+triple_llama   tokens 13950 rel 1.07 units/passage 14.4 hops 86.3 [79.4, 92.2] (n=102) chains 67.5 [52.5, 82.5] (n=40)
+haiku          tokens 13658 rel 1.05 units/passage 10.3 hops 93.1 [88.2, 97.1] (n=102) chains 82.5 [70.0, 92.5] (n=40)
+sonnet         tokens 15096 rel 1.16 units/passage 11.8 hops 95.1 [90.2, 99.0] (n=102) chains 87.5 [77.5, 97.5] (n=40)
+opus           tokens 17508 rel 1.34 units/passage 13.8 hops 95.1 [90.2, 99.0] (n=102) chains 87.5 [77.5, 97.5] (n=40)
+['dense', 'passage'] missing 0 EM 22.0 [14.0, 30.0] F1 31.2 [23.2, 39.7]
+['dense', 'sentence'] missing 0 EM 32.0 [23.0, 41.0] F1 39.9 [31.4, 48.8]
+['graph-gpt', 'passage'] missing 0 EM 26.0 [18.0, 35.0] F1 33.3 [24.7, 42.0]
+['graph-gpt', 'sentence'] missing 0 EM 31.0 [22.0, 40.0] F1 38.0 [29.1, 46.9]
+['graph-gpt', 'triple_gpt'] missing 0 EM 36.0 [27.0, 46.0] F1 43.8 [34.7, 52.8]
+['none', 'none'] missing 0 EM 28.0 [19.0, 37.0] F1 42.1 [33.8, 50.4]
+('graph-gpt', 'passage') - ('dense', 'passage') EM 4.0 [-6.0, 14.0] F1 2.1 [-8.2, 12.7]
+('graph-gpt', 'sentence') - ('dense', 'sentence') EM -1.0 [-9.0, 7.0] F1 -2.0 [-9.4, 5.4]
+('graph-gpt', 'triple_gpt') - ('graph-gpt', 'sentence') EM 5.0 [-2.0, 13.0] F1 5.8 [-0.3, 12.2]
+('graph-gpt', 'triple_gpt') - ('graph-gpt', 'passage') EM 10.0 [1.0, 19.0] F1 10.5 [2.2, 19.0]

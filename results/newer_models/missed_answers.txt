@@ -1,0 +1,58 @@
+triple_llama - gpt chain -10.0 [-22.5, 2.5]
+triple_llama - gpt hop -4.6 [-11.2, 1.7]
+haiku - gpt chain +5.0 [-7.5, 17.5]
+haiku - gpt hop +1.2 [-3.8, 6.9]
+sonnet - gpt chain +10.0 [0.0, 22.5]
+sonnet - gpt hop +4.4 [-1.2, 10.0]
+opus - gpt chain +10.0 [0.0, 22.5]
+opus - gpt hop +4.4 [-0.6, 10.0]
+
+## triple_gpt
+- The dynasty regrouped and defeated the Portuguese | Myanmar => ['Myanmar defeated Portuguese', 'Myanmar defeated Siam']
+- consisting largely of World War I veterans | Freikorps => ['Freikorps consisted largely of World War I veterans', 'Freikorps was raised after World War I']
+- the Dutch Republic | New York City => ['New York City founded in 1624', 'New York City was named New Amsterdam']
+- ATS - 6 (Applications Technology Satellite - 6) | ATS-6 => ['ATS-6 is a NASA experimental satellite', "ATS-6 called world's first educational satellite"]
+- "Archibald, certainly not!" | Anti-aircraft warfare => ['Air Defence of Great Britain was created by Britain', 'Air Defence of Great Britain is abbreviated as ADGB']
+- Alfredo Stroessner's Paraguay | Josip Broz Tito => ['Alfredo Stroessner is leader of Paraguay', 'Yugoslavia had diplomatic relations with Alfredo Stroessner']
+- 582 feet (177 m) | Home run => ['longest verifiable home run was measured at 582 feet', 'Major League Baseball has a longest verifiable home run distance of 575 feet']
+- Greek mythology | Sicyon (mythology) => ['Sicyon is the eponym of polis', 'Sicyon previously known as Aegiale']
+- Bharat Ratna | Raghunath Dhondo Karve => ['Raghunath Dhondo Karve born in Chitpavan Brahmin family', 'Raghunath Dhondo Karve is the eldest son of Maharshi Dhondo Keshav Karve']
+
+## triple_llama
+- The dynasty regrouped and defeated the Portuguese | Myanmar => ['Myanmar defeated Portuguese', 'Myanmar defeated Siam']
+- consisting largely of World War I veterans | Freikorps => ['Freikorps consisted of World War I veterans', 'World War I veterans joined Freikorps']
+- ADM Michael S. Rogers | Director of the National Security Agency => ['Michael S. Rogers served as Director of National Security Agency', 'Michael S. Rogers served under Barack Obama']
+- 2 million | Huguenots => ['Huguenots fled to Dutch Republic', 'Dutch Republic received Huguenots']
+- ATS - 6 (Applications Technology Satellite - 6) | ATS-6 => ['ATS-6 also known as Applications Technology Satellite - 6', 'ATS-6 is experimental satellite']
+- "Archibald, certainly not!" | Anti-aircraft warfare => ['Britain created Air Defence of Great Britain', 'Air Defence of Great Britain created in 1925']
+- 10-year | Dissolution of the Soviet Union => ['Ukrainian Autocephalous Orthodox Church enthroned Mstyslav', 'Mstyslav became Patriarch of Kiev and all Ukraine']
+- Alfredo Stroessner's Paraguay | Josip Broz Tito => ['Paraguay was ruled by Alfredo Stroessner', 'Alfredo Stroessner was a right-wing leader']
+- Fed Cup | 1972 Federation Cup (tennis) => ['1972 Federation Cup was held at Ellis Park', '1972 Federation Cup took place in South Africa']
+- after the World Series | Major League Baseball Most Valuable Player Award => ['World Series takes place after MVP voting', 'MVP voting takes place before World Series']
+- 582 feet (177 m) | Home run => ['Joey Meyer hit home run distance 582 feet', 'Babe Ruth hit home run distance 575 feet']
+- 1981 | 1973 oil crisis => ['1973 oil crisis occurred in 1973', 'Toyota introduced Toyota Corona Mark II']
+- around 140 million years ago | Opening of the North Atlantic Ocean => ['South Atlantic Ocean opened 140 million years ago', 'Indian Ocean formed 140 million years ago']
+- 16,801 | University of Miami => ['University of Miami located in Coral Gables', 'University of Miami located in Florida']
+
+## haiku
+- consisting largely of World War I veterans | Freikorps => ['Freikorps consisted largely of World War I veterans', 'Freikorps were raised during aftermath of World War I and German Revolution of 1918-19']
+- ADM Michael S. Rogers | Director of the National Security Agency => ['Michael S. Rogers served as Director of National Security Agency from April 2, 2014 to present', 'Michael S. Rogers served under Barack Obama']
+- ATS - 6 (Applications Technology Satellite - 6) | ATS-6 => ['ATS-6 was a NASA experimental satellite built by Fairchild Space and Electronics Division', "ATS-6 has been called world's first educational satellite"]
+- "Archibald, certainly not!" | Anti-aircraft warfare => ['Britain first used the term air defence air defence', 'Air Defence of Great Britain (ADGB) was created as Royal Air Force command in 1925']
+- Yugoslavia | Josip Broz Tito => ['Josip Broz Tito offered in 1968 to fly to Prague on three hours notice for Alexander Dubček', 'Alexander Dubček was Czechoslovak leader']
+- latitude 90 ° North | North Pole => ['North Pole defines geodetic latitude 90° North', 'North Pole is the northernmost point on Earth']
+- Greek mythology | Sicyon (mythology) => ['Sicyon is the eponym of polis of the same name', 'polis of Sicyon was previously known as Aegiale']
+
+## sonnet
+- The dynasty regrouped and defeated the Portuguese | Myanmar => ['Toungoo Dynasty defeated in 1613 Portuguese', 'Toungoo Dynasty defeated in 1614 Siam']
+- consisting largely of World War I veterans | Freikorps => ['Freikorps consisted largely of World War I veterans', 'Freikorps raised after World War I']
+- ATS - 6 (Applications Technology Satellite - 6) | ATS-6 => ['ATS-6 stands for Applications Technology Satellite - 6', 'ATS-6 was experimental satellite of NASA']
+- Alfredo Stroessner's Paraguay | Josip Broz Tito => ['Alfredo Stroessner ruled Paraguay', 'Yugoslavia was only communist country allowed an embassy in Paraguay']
+- latitude 90 ° North | North Pole => ['North Pole defines geodetic latitude 90° North', 'North Pole has along tight latitude circles counterclockwise as east and clockwise as west']
+
+## opus
+- The dynasty regrouped and defeated the Portuguese | Myanmar => ['Toungoo Dynasty regrouped and defeated in 1613 Portuguese', 'Toungoo Dynasty defeated in 1614 Siam']
+- consisting largely of World War I veterans | Freikorps => ['Freikorps consisted largely of World War I veterans', 'Freikorps raised in the aftermath of World War I']
+- ATS - 6 (Applications Technology Satellite - 6) | ATS-6 => ['ATS-6 full name Applications Technology Satellite-6', 'ATS-6 was a NASA experimental satellite']
+- Alfredo Stroessner's Paraguay | Josip Broz Tito => ['Paraguay led by Alfredo Stroessner', 'Yugoslavia was only communist country allowed to have an embassy in Paraguay']
+- latitude 90 ° North | North Pole => ['North Pole defines geodetic latitude 90° North', 'counterclockwise along tight latitude circles at the North Pole is east']

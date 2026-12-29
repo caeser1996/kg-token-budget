@@ -1,0 +1,5 @@
+w=0.000 dev passage mean 0.2320 | test chain passages [ 1.6 10.9 22.9 33.1 41.9] sentences [ 4.  13.6 25.  36.4 45.7]
+w=0.005 dev passage mean 0.2393 | test chain passages [ 1.7 11.  23.6 35.3 46. ] sentences [ 4.  14.  24.6 37.  48.1]
+w=0.010 dev passage mean 0.2400 | test chain passages [ 1.7 11.  24.3 36.1 47.4] sentences [ 3.9 14.  25.3 37.1 47.7]
+w=0.020 dev passage mean 0.2347 | test chain passages [ 1.7 10.9 25.1 36.  48.3] sentences [ 3.6 13.7 25.  36.6 46.9]
+w=0.050 dev passage mean 0.2307 | test chain passages [ 1.7 11.4 24.1 35.6 45.7] sentences [ 3.3 13.4 23.7 34.9 45.6]

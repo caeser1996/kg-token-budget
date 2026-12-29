@@ -1,0 +1,1200 @@
+{"q": 749, "w": "dense", "u": "passage", "a": "Thailand", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 749, "w": "dense", "u": "sentence", "a": "Thailand", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 0.0, 9]}
+{"q": 749, "w": "graph-gpt", "u": "passage", "a": "Somalis", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 749, "w": "graph-gpt", "u": "sentence", "a": "Somalis", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 749, "w": "graph-gpt", "u": "triple_gpt", "a": "Somali are divided among Ethiopia", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.25, 0.0, 8]}
+{"q": 749, "w": "gold", "u": "passage", "a": "Vat Yotkeo", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 241, "w": "dense", "u": "passage", "a": "German Socialist Party", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 241, "w": "dense", "u": "sentence", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 577, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 241, "w": "graph-gpt", "u": "passage", "a": "German Revolution of 1918\u201319", "em": 0.0, "f1": 0.18181818181818182, "pt": 554, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 241, "w": "graph-gpt", "u": "sentence", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 241, "w": "graph-gpt", "u": "triple_gpt", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 241, "w": "gold", "u": "passage", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 321, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 324, "w": "dense", "u": "passage", "a": "Loi Mountains of Laos", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 324, "w": "dense", "u": "sentence", "a": "Monashee Mountains", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 324, "w": "graph-gpt", "u": "passage", "a": "Drakensberg, Lesotho", "em": 0.0, "f1": 0.0, "pt": 545, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 324, "w": "graph-gpt", "u": "sentence", "a": "Drakensberg, Lesotho", "em": 0.0, "f1": 0.0, "pt": 566, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 324, "w": "graph-gpt", "u": "triple_gpt", "a": "Thaba Putsoa", "em": 1.0, "f1": 1.0, "pt": 569, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 324, "w": "gold", "u": "passage", "a": "Thaba Putsoa - location Maloti Mountains (Drakensberg), Lesotho - elevation 3,3", "em": 0.0, "f1": 0.3333333333333333, "pt": 356, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 959, "w": "dense", "u": "passage", "a": "2 million", "em": 1.0, "f1": 1.0, "pt": 545, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 959, "w": "dense", "u": "sentence", "a": "1700", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 1.0, 7]}
+{"q": 959, "w": "graph-gpt", "u": "passage", "a": "1624", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 959, "w": "graph-gpt", "u": "sentence", "a": "1624", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 959, "w": "graph-gpt", "u": "triple_gpt", "a": "1624", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 959, "w": "gold", "u": "passage", "a": "2 million", "em": 1.0, "f1": 1.0, "pt": 403, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 466, "w": "dense", "u": "passage", "a": "Michael Gerald Ford", "em": 0.0, "f1": 0.0, "pt": 546, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 466, "w": "dense", "u": "sentence", "a": "Honolulu, Hawaii", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 466, "w": "graph-gpt", "u": "passage", "a": "July 4, 1872", "em": 0.0, "f1": 0.0, "pt": 524, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 466, "w": "graph-gpt", "u": "sentence", "a": "United States", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 466, "w": "graph-gpt", "u": "triple_gpt", "a": "Plymouth Notch, Vermont", "em": 0.0, "f1": 0.8, "pt": 571, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 466, "w": "gold", "u": "passage", "a": "Plymouth Notch, Vermont", "em": 0.0, "f1": 0.8, "pt": 307, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 328, "w": "dense", "u": "passage", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 550, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 328, "w": "dense", "u": "sentence", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 583, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 328, "w": "graph-gpt", "u": "passage", "a": "IRS-P2", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 328, "w": "graph-gpt", "u": "sentence", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 584, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 328, "w": "graph-gpt", "u": "triple_gpt", "a": "INSAT-4CR", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 1.0, 9]}
+{"q": 328, "w": "gold", "u": "passage", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 316, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 835, "w": "dense", "u": "passage", "a": "France", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 835, "w": "dense", "u": "sentence", "a": "France", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 835, "w": "graph-gpt", "u": "passage", "a": "France", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 835, "w": "graph-gpt", "u": "sentence", "a": "France", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 835, "w": "graph-gpt", "u": "triple_gpt", "a": "Johann Tillmann", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 835, "w": "gold", "u": "passage", "a": "Solidarity, Poland", "em": 0.0, "f1": 0.0, "pt": 507, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 902, "w": "dense", "u": "passage", "a": "Blaine", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 902, "w": "dense", "u": "sentence", "a": "Strasbourg", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 13]}
+{"q": 902, "w": "graph-gpt", "u": "passage", "a": "Ramsey County", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 902, "w": "graph-gpt", "u": "sentence", "a": "Gallatin County", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 9]}
+{"q": 902, "w": "graph-gpt", "u": "triple_gpt", "a": "Bozeman", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 902, "w": "gold", "u": "passage", "a": "Wisconsin", "em": 0.0, "f1": 0.0, "pt": 465, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 319, "w": "dense", "u": "passage", "a": "The narrator on How I Met Your Mother ends up with the titular Mother.", "em": 0.0, "f1": 0.6666666666666666, "pt": 551, "s": [0.0, 0.0, 1.0, 3]}
+{"q": 319, "w": "dense", "u": "sentence", "a": "The Mother", "em": 1.0, "f1": 1.0, "pt": 572, "s": [0.0, 0.0, 1.0, 8]}
+{"q": 319, "w": "graph-gpt", "u": "passage", "a": "Cristin Milioti", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 319, "w": "graph-gpt", "u": "sentence", "a": "Cristin Milioti", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 319, "w": "graph-gpt", "u": "triple_gpt", "a": "Bob Saget", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 319, "w": "gold", "u": "passage", "a": "The Mother", "em": 1.0, "f1": 1.0, "pt": 285, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 633, "w": "dense", "u": "passage", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 589, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 633, "w": "dense", "u": "sentence", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 587, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 633, "w": "graph-gpt", "u": "passage", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 587, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 633, "w": "graph-gpt", "u": "sentence", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 589, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 633, "w": "graph-gpt", "u": "triple_gpt", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 587, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 633, "w": "gold", "u": "passage", "a": "10 years", "em": 0.0, "f1": 0.5, "pt": 335, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 390, "w": "dense", "u": "passage", "a": "Yugoslavia", "em": 0.0, "f1": 0.0, "pt": 599, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 390, "w": "dense", "u": "sentence", "a": "Yugoslavia", "em": 0.0, "f1": 0.0, "pt": 612, "s": [0.0, 0.5, 1.0, 12]}
+{"q": 390, "w": "graph-gpt", "u": "passage", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 390, "w": "graph-gpt", "u": "sentence", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 611, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 390, "w": "graph-gpt", "u": "triple_gpt", "a": "Yugoslavia", "em": 0.0, "f1": 0.0, "pt": 612, "s": [0.0, 0.25, 1.0, 23]}
+{"q": 390, "w": "gold", "u": "passage", "a": "Yugoslavia", "em": 0.0, "f1": 0.0, "pt": 483, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 155, "w": "dense", "u": "passage", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 561, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 155, "w": "dense", "u": "sentence", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 155, "w": "graph-gpt", "u": "passage", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 155, "w": "graph-gpt", "u": "sentence", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 570, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 155, "w": "graph-gpt", "u": "triple_gpt", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 17]}
+{"q": 155, "w": "gold", "u": "passage", "a": "Fed Cup", "em": 0.0, "f1": 0.0, "pt": 266, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 664, "w": "dense", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 664, "w": "dense", "u": "sentence", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 572, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 664, "w": "graph-gpt", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 549, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 664, "w": "graph-gpt", "u": "sentence", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 664, "w": "graph-gpt", "u": "triple_gpt", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 664, "w": "gold", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 285, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 758, "w": "dense", "u": "passage", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 758, "w": "dense", "u": "sentence", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 584, "s": [0.0, 0.6666666666666666, 1.0, 10]}
+{"q": 758, "w": "graph-gpt", "u": "passage", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 582, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 758, "w": "graph-gpt", "u": "sentence", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 758, "w": "graph-gpt", "u": "triple_gpt", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 758, "w": "gold", "u": "passage", "a": "1973, 1981", "em": 0.0, "f1": 0.6666666666666666, "pt": 549, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 520, "w": "dense", "u": "passage", "a": "Collin County", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 520, "w": "dense", "u": "sentence", "a": "North Carolina", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 10]}
+{"q": 520, "w": "graph-gpt", "u": "passage", "a": "New Hampshire", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 520, "w": "graph-gpt", "u": "sentence", "a": "North Carolina", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 7]}
+{"q": 520, "w": "graph-gpt", "u": "triple_gpt", "a": "Delta", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 520, "w": "gold", "u": "passage", "a": "Brown County", "em": 0.0, "f1": 0.0, "pt": 352, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 316, "w": "dense", "u": "passage", "a": "488", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 316, "w": "dense", "u": "sentence", "a": "256", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 316, "w": "graph-gpt", "u": "passage", "a": "2", "em": 0.0, "f1": 0.0, "pt": 554, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 316, "w": "graph-gpt", "u": "sentence", "a": "2", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 316, "w": "graph-gpt", "u": "triple_gpt", "a": "2", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 316, "w": "gold", "u": "passage", "a": "38", "em": 1.0, "f1": 1.0, "pt": 365, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 237, "w": "dense", "u": "passage", "a": "Gitega", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 237, "w": "dense", "u": "sentence", "a": "France", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 13]}
+{"q": 237, "w": "graph-gpt", "u": "passage", "a": "South Africa", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 237, "w": "graph-gpt", "u": "sentence", "a": "Burundi", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 7]}
+{"q": 237, "w": "graph-gpt", "u": "triple_gpt", "a": "Russia", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.25, 0.0, 8]}
+{"q": 237, "w": "gold", "u": "passage", "a": "Thein Sein", "em": 1.0, "f1": 1.0, "pt": 473, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 298, "w": "dense", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 593, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 298, "w": "dense", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 591, "s": [0.0, 0.3333333333333333, 0.0, 8]}
+{"q": 298, "w": "graph-gpt", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 553, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 298, "w": "graph-gpt", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 589, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 298, "w": "graph-gpt", "u": "triple_gpt", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 592, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 298, "w": "gold", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 583, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 875, "w": "dense", "u": "passage", "a": "1984", "em": 1.0, "f1": 1.0, "pt": 552, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 875, "w": "dense", "u": "sentence", "a": "2015", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.6666666666666666, 1.0, 9]}
+{"q": 875, "w": "graph-gpt", "u": "passage", "a": "1984", "em": 1.0, "f1": 1.0, "pt": 560, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 875, "w": "graph-gpt", "u": "sentence", "a": "1984", "em": 1.0, "f1": 1.0, "pt": 575, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 875, "w": "graph-gpt", "u": "triple_gpt", "a": "1984", "em": 1.0, "f1": 1.0, "pt": 574, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 875, "w": "gold", "u": "passage", "a": "1984", "em": 1.0, "f1": 1.0, "pt": 433, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 969, "w": "dense", "u": "passage", "a": "18th district", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 969, "w": "dense", "u": "sentence", "a": "18th district", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 969, "w": "graph-gpt", "u": "passage", "a": "Berkshire", "em": 0.0, "f1": 0.6666666666666666, "pt": 563, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 969, "w": "graph-gpt", "u": "sentence", "a": "Woolhampton", "em": 0.0, "f1": 0.0, "pt": 566, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 969, "w": "graph-gpt", "u": "triple_gpt", "a": "Windsor Great Park", "em": 0.0, "f1": 0.0, "pt": 568, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 969, "w": "gold", "u": "passage", "a": "Berkshire", "em": 0.0, "f1": 0.6666666666666666, "pt": 279, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 224, "w": "dense", "u": "passage", "a": "F\u00e9d\u00e9ration Internationale de Football Association", "em": 0.0, "f1": 0.4, "pt": 571, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 224, "w": "dense", "u": "sentence", "a": "F\u00e9d\u00e9ration Internationale de Football Association", "em": 0.0, "f1": 0.4, "pt": 573, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 224, "w": "graph-gpt", "u": "passage", "a": "Deutscher", "em": 0.0, "f1": 0.0, "pt": 556, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 224, "w": "graph-gpt", "u": "sentence", "a": "Deutscher", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 224, "w": "graph-gpt", "u": "triple_gpt", "a": "DFB", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 1.0, 7]}
+{"q": 224, "w": "gold", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 289, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 775, "w": "dense", "u": "passage", "a": "Estanislau da Silva", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 775, "w": "dense", "u": "sentence", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 0.0, 7]}
+{"q": 775, "w": "graph-gpt", "u": "passage", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 775, "w": "graph-gpt", "u": "sentence", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 775, "w": "graph-gpt", "u": "triple_gpt", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 775, "w": "gold", "u": "passage", "a": "Francisco Guterres", "em": 1.0, "f1": 1.0, "pt": 912, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 867, "w": "dense", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 573, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 867, "w": "dense", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 585, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 867, "w": "graph-gpt", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 589, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 867, "w": "graph-gpt", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 590, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 867, "w": "graph-gpt", "u": "triple_gpt", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 587, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 867, "w": "gold", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 522, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 797, "w": "dense", "u": "passage", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 562, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 797, "w": "dense", "u": "sentence", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 570, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 797, "w": "graph-gpt", "u": "passage", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 570, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 797, "w": "graph-gpt", "u": "sentence", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 569, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 797, "w": "graph-gpt", "u": "triple_gpt", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 569, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 797, "w": "gold", "u": "passage", "a": "1819", "em": 0.0, "f1": 0.5, "pt": 289, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 700, "w": "dense", "u": "passage", "a": "Johnny Depp", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 700, "w": "dense", "u": "sentence", "a": "Peter Ostrum", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.0, 0.0, 11]}
+{"q": 700, "w": "graph-gpt", "u": "passage", "a": "Gene Wilder", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 700, "w": "graph-gpt", "u": "sentence", "a": "Johnny Depp", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 700, "w": "graph-gpt", "u": "triple_gpt", "a": "Gene Wilder", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 700, "w": "gold", "u": "passage", "a": "Veruca Salt", "em": 0.0, "f1": 0.0, "pt": 236, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 548, "w": "dense", "u": "passage", "a": "Chuck Norris", "em": 0.0, "f1": 0.0, "pt": 546, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 548, "w": "dense", "u": "sentence", "a": "Wilson", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 548, "w": "graph-gpt", "u": "passage", "a": "Noble Willingham", "em": 0.0, "f1": 0.0, "pt": 552, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 548, "w": "graph-gpt", "u": "sentence", "a": "Aaron Norris", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 548, "w": "graph-gpt", "u": "triple_gpt", "a": "Aaron Norris", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 548, "w": "gold", "u": "passage", "a": "Chuck Norris", "em": 0.0, "f1": 0.0, "pt": 267, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 114, "w": "dense", "u": "passage", "a": "1918", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.0, 1.0, 5]}
+{"q": 114, "w": "dense", "u": "sentence", "a": "1815", "em": 0.0, "f1": 0.0, "pt": 599, "s": [0.0, 0.6666666666666666, 1.0, 9]}
+{"q": 114, "w": "graph-gpt", "u": "passage", "a": "Napoleon", "em": 0.0, "f1": 0.0, "pt": 599, "s": [0.0, 0.3333333333333333, 1.0, 3]}
+{"q": 114, "w": "graph-gpt", "u": "sentence", "a": "Congress of Vienna", "em": 0.0, "f1": 0.2857142857142857, "pt": 598, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 114, "w": "graph-gpt", "u": "triple_gpt", "a": "War of the Fifth Coalition", "em": 0.0, "f1": 0.25, "pt": 600, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 114, "w": "gold", "u": "passage", "a": "World War I", "em": 0.0, "f1": 0.0, "pt": 817, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 101, "w": "dense", "u": "passage", "a": "Texas Tech University", "em": 0.0, "f1": 0.2857142857142857, "pt": 579, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 101, "w": "dense", "u": "sentence", "a": "Valley City State University", "em": 0.0, "f1": 0.25, "pt": 587, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 101, "w": "graph-gpt", "u": "passage", "a": "Minnesota History Center", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.75, 1.0, 6]}
+{"q": 101, "w": "graph-gpt", "u": "sentence", "a": "North Carolina State University", "em": 0.0, "f1": 0.5, "pt": 589, "s": [0.0, 0.75, 1.0, 6]}
+{"q": 101, "w": "graph-gpt", "u": "triple_gpt", "a": "North Carolina State University", "em": 0.0, "f1": 0.5, "pt": 590, "s": [0.0, 0.75, 1.0, 5]}
+{"q": 101, "w": "gold", "u": "passage", "a": "Georgia", "em": 0.0, "f1": 0.0, "pt": 438, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 170, "w": "dense", "u": "passage", "a": "3", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 170, "w": "dense", "u": "sentence", "a": "2", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 170, "w": "graph-gpt", "u": "passage", "a": "3", "em": 0.0, "f1": 0.0, "pt": 553, "s": [0.0, 0.6666666666666666, 1.0, 2]}
+{"q": 170, "w": "graph-gpt", "u": "sentence", "a": "3", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 170, "w": "graph-gpt", "u": "triple_gpt", "a": "2", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 170, "w": "gold", "u": "passage", "a": "3", "em": 0.0, "f1": 0.0, "pt": 742, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 203, "w": "dense", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 203, "w": "dense", "u": "sentence", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 572, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 203, "w": "graph-gpt", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 568, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 203, "w": "graph-gpt", "u": "sentence", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 572, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 203, "w": "graph-gpt", "u": "triple_gpt", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 203, "w": "gold", "u": "passage", "a": "Luke Bryan", "em": 0.0, "f1": 0.0, "pt": 249, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 342, "w": "dense", "u": "passage", "a": "Jack Michel", "em": 1.0, "f1": 1.0, "pt": 559, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 342, "w": "dense", "u": "sentence", "a": "Hollywood Property Investments", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 342, "w": "graph-gpt", "u": "passage", "a": "Bradley Bennett", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 342, "w": "graph-gpt", "u": "sentence", "a": "Hollywood Property Investments", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 342, "w": "graph-gpt", "u": "triple_gpt", "a": "Hollywood Property Investments", "em": 0.0, "f1": 0.0, "pt": 572, "s": [1.0, 1.0, 1.0, 14]}
+{"q": 342, "w": "gold", "u": "passage", "a": "Hollywood Property Investments", "em": 0.0, "f1": 0.0, "pt": 176, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 778, "w": "dense", "u": "passage", "a": "5th", "em": 0.0, "f1": 0.0, "pt": 566, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 778, "w": "dense", "u": "sentence", "a": "551-600", "em": 1.0, "f1": 1.0, "pt": 577, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 778, "w": "graph-gpt", "u": "passage", "a": "551-600", "em": 1.0, "f1": 1.0, "pt": 561, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 778, "w": "graph-gpt", "u": "sentence", "a": "551-600", "em": 1.0, "f1": 1.0, "pt": 573, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 778, "w": "graph-gpt", "u": "triple_gpt", "a": "Cairo University", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 778, "w": "gold", "u": "passage", "a": "551-600", "em": 1.0, "f1": 1.0, "pt": 258, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 563, "w": "dense", "u": "passage", "a": "10.747", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 563, "w": "dense", "u": "sentence", "a": "127.5", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 563, "w": "graph-gpt", "u": "passage", "a": "134.9", "em": 0.0, "f1": 0.0, "pt": 551, "s": [0.0, 0.5, 0.0, 2]}
+{"q": 563, "w": "graph-gpt", "u": "sentence", "a": "134.9", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 563, "w": "graph-gpt", "u": "triple_gpt", "a": "349.5 km2", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 563, "w": "gold", "u": "passage", "a": "17.037", "em": 0.0, "f1": 0.6666666666666666, "pt": 274, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 543, "w": "dense", "u": "passage", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 593, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 543, "w": "dense", "u": "sentence", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 593, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 543, "w": "graph-gpt", "u": "passage", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 543, "w": "graph-gpt", "u": "sentence", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 543, "w": "graph-gpt", "u": "triple_gpt", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.6666666666666666, 1.0, 7]}
+{"q": 543, "w": "gold", "u": "passage", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 391, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 113, "w": "dense", "u": "passage", "a": "2003", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 113, "w": "dense", "u": "sentence", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 581, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 113, "w": "graph-gpt", "u": "passage", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 569, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 113, "w": "graph-gpt", "u": "sentence", "a": "1973 oil crisis", "em": 0.0, "f1": 0.0, "pt": 580, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 113, "w": "graph-gpt", "u": "triple_gpt", "a": "1980s", "em": 0.0, "f1": 0.0, "pt": 583, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 113, "w": "gold", "u": "passage", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 485, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 131, "w": "dense", "u": "passage", "a": "Nothing Records", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 131, "w": "dense", "u": "sentence", "a": "Nothing Records", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 15]}
+{"q": 131, "w": "graph-gpt", "u": "passage", "a": "Hawk Nelson", "em": 0.0, "f1": 0.0, "pt": 568, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 131, "w": "graph-gpt", "u": "sentence", "a": "Sony Music", "em": 0.0, "f1": 0.0, "pt": 567, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 131, "w": "graph-gpt", "u": "triple_gpt", "a": "DeSoto Records", "em": 0.0, "f1": 0.0, "pt": 569, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 131, "w": "gold", "u": "passage", "a": "Fair Trade Services", "em": 1.0, "f1": 1.0, "pt": 279, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 197, "w": "dense", "u": "passage", "a": "Jaime Murray", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 197, "w": "dense", "u": "sentence", "a": "Freddie Stroma", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.0, 1.0, 11]}
+{"q": 197, "w": "graph-gpt", "u": "passage", "a": "Jaime Murray", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 197, "w": "graph-gpt", "u": "sentence", "a": "Jaime Murray", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 197, "w": "graph-gpt", "u": "triple_gpt", "a": "Jaime Murray", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 197, "w": "gold", "u": "passage", "a": "Liam Garrigan", "em": 1.0, "f1": 1.0, "pt": 389, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 552, "w": "dense", "u": "passage", "a": "1,200 miles", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 552, "w": "dense", "u": "sentence", "a": "72 km", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 13]}
+{"q": 552, "w": "graph-gpt", "u": "passage", "a": "72 km", "em": 0.0, "f1": 0.0, "pt": 560, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 552, "w": "graph-gpt", "u": "sentence", "a": "120 miles", "em": 0.0, "f1": 0.0, "pt": 569, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 552, "w": "graph-gpt", "u": "triple_gpt", "a": "45 miles", "em": 0.0, "f1": 0.6666666666666666, "pt": 568, "s": [1.0, 1.0, 1.0, 17]}
+{"q": 552, "w": "gold", "u": "passage", "a": "72 km", "em": 0.0, "f1": 0.0, "pt": 374, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 272, "w": "dense", "u": "passage", "a": "100,000", "em": 0.0, "f1": 0.5714285714285714, "pt": 565, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 272, "w": "dense", "u": "sentence", "a": "100,000", "em": 0.0, "f1": 0.5714285714285714, "pt": 568, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 272, "w": "graph-gpt", "u": "passage", "a": "3", "em": 0.0, "f1": 0.0, "pt": 543, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 272, "w": "graph-gpt", "u": "sentence", "a": "100,000", "em": 0.0, "f1": 0.5714285714285714, "pt": 573, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 272, "w": "graph-gpt", "u": "triple_gpt", "a": "5\u20137 million", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 13]}
+{"q": 272, "w": "gold", "u": "passage", "a": "75,000 to 100,000", "em": 1.0, "f1": 1.0, "pt": 399, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 854, "w": "dense", "u": "passage", "a": "Beyonc\u00e9", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 854, "w": "dense", "u": "sentence", "a": "Jay Z", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.6666666666666666, 0.0, 11]}
+{"q": 854, "w": "graph-gpt", "u": "passage", "a": "Beyonc\u00e9", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 854, "w": "graph-gpt", "u": "sentence", "a": "Beyonc\u00e9", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 854, "w": "graph-gpt", "u": "triple_gpt", "a": "Beyonc\u00e9", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 854, "w": "gold", "u": "passage", "a": "Michael Jackson", "em": 0.0, "f1": 0.0, "pt": 601, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 35, "w": "dense", "u": "passage", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 563, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 35, "w": "dense", "u": "sentence", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 572, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 35, "w": "graph-gpt", "u": "passage", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 544, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 35, "w": "graph-gpt", "u": "sentence", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 573, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 35, "w": "graph-gpt", "u": "triple_gpt", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 571, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 35, "w": "gold", "u": "passage", "a": "Governor-General of India", "em": 1.0, "f1": 1.0, "pt": 309, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 702, "w": "dense", "u": "passage", "a": "To support the German submarine force in the Battle of the Atlantic.", "em": 0.0, "f1": 0.19047619047619047, "pt": 578, "s": [0.0, 0.3333333333333333, 1.0, 4]}
+{"q": 702, "w": "dense", "u": "sentence", "a": "To relieve pressure from the expected German attack into Alsace-Lorraine, Napoleon III and the French high command planned a se", "em": 0.0, "f1": 0.06666666666666667, "pt": 579, "s": [0.0, 0.3333333333333333, 1.0, 13]}
+{"q": 702, "w": "graph-gpt", "u": "passage", "a": "To answer the question, I'll use the context provided:", "em": 0.0, "f1": 0.1, "pt": 573, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 702, "w": "graph-gpt", "u": "sentence", "a": "To answer the question using only the context provided, the goal of Germany in the Battle of the Atlantic was to attack shipping", "em": 0.0, "f1": 0.26666666666666666, "pt": 579, "s": [0.0, 0.3333333333333333, 1.0, 8]}
+{"q": 702, "w": "graph-gpt", "u": "triple_gpt", "a": "To 4 June 1940", "em": 0.0, "f1": 0.125, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 702, "w": "gold", "u": "passage", "a": "To prevent the build-up of Allied supplies and equipment in the British Isles for the invasion of occupied Europe.", "em": 0.0, "f1": 0.13793103448275862, "pt": 592, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 576, "w": "dense", "u": "passage", "a": "Scott Cooley", "em": 0.0, "f1": 0.0, "pt": 536, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 576, "w": "dense", "u": "sentence", "a": "Sam Elliott", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 576, "w": "graph-gpt", "u": "passage", "a": "Wayne Dehart", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 576, "w": "graph-gpt", "u": "sentence", "a": "Wayne Dehart", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 576, "w": "graph-gpt", "u": "triple_gpt", "a": "Chuck Norris", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 576, "w": "gold", "u": "passage", "a": "Josh Randall", "em": 0.0, "f1": 0.0, "pt": 268, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 806, "w": "dense", "u": "passage", "a": "Egyptian religion", "em": 0.0, "f1": 0.8, "pt": 563, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 806, "w": "dense", "u": "sentence", "a": "Egyptian religion", "em": 0.0, "f1": 0.8, "pt": 569, "s": [0.0, 0.0, 0.0, 12]}
+{"q": 806, "w": "graph-gpt", "u": "passage", "a": "Egyptian religion", "em": 0.0, "f1": 0.8, "pt": 563, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 806, "w": "graph-gpt", "u": "sentence", "a": "Egyptian religion", "em": 0.0, "f1": 0.8, "pt": 569, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 806, "w": "graph-gpt", "u": "triple_gpt", "a": "Oriental Orthodoxy", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 806, "w": "gold", "u": "passage", "a": "Ancient Egyptian religion", "em": 1.0, "f1": 1.0, "pt": 354, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 187, "w": "dense", "u": "passage", "a": "74th", "em": 1.0, "f1": 1.0, "pt": 569, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 187, "w": "dense", "u": "sentence", "a": "UNAM ranked 74th in the Top 200 World University Ranking published by Times Higher Education (then", "em": 0.0, "f1": 0.125, "pt": 572, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 187, "w": "graph-gpt", "u": "passage", "a": "University of Mexico", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 187, "w": "graph-gpt", "u": "sentence", "a": "Times Higher Education", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 187, "w": "graph-gpt", "u": "triple_gpt", "a": "UNAM", "em": 0.0, "f1": 0.0, "pt": 569, "s": [1.0, 1.0, 1.0, 14]}
+{"q": 187, "w": "gold", "u": "passage", "a": "74th", "em": 1.0, "f1": 1.0, "pt": 355, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 952, "w": "dense", "u": "passage", "a": "Bernard Lens I", "em": 0.0, "f1": 0.0, "pt": 542, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 952, "w": "dense", "u": "sentence", "a": "Arnold Hermann Lossow", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 952, "w": "graph-gpt", "u": "passage", "a": "Francis Bacon", "em": 0.0, "f1": 0.5, "pt": 568, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 952, "w": "graph-gpt", "u": "sentence", "a": "Francis Bacon", "em": 0.0, "f1": 0.5, "pt": 571, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 952, "w": "graph-gpt", "u": "triple_gpt", "a": "Albrecht D\u00fcrer", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 952, "w": "gold", "u": "passage", "a": "Sir Nicholas Bacon", "em": 1.0, "f1": 1.0, "pt": 378, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 73, "w": "dense", "u": "passage", "a": "Nanjing", "em": 1.0, "f1": 1.0, "pt": 583, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 73, "w": "dense", "u": "sentence", "a": "Nanjing", "em": 1.0, "f1": 1.0, "pt": 581, "s": [0.0, 0.3333333333333333, 1.0, 6]}
+{"q": 73, "w": "graph-gpt", "u": "passage", "a": "Lhasa", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.3333333333333333, 1.0, 4]}
+{"q": 73, "w": "graph-gpt", "u": "sentence", "a": "Nanjing", "em": 1.0, "f1": 1.0, "pt": 584, "s": [0.0, 0.3333333333333333, 1.0, 5]}
+{"q": 73, "w": "graph-gpt", "u": "triple_gpt", "a": "Nanjing", "em": 1.0, "f1": 1.0, "pt": 585, "s": [0.0, 0.3333333333333333, 1.0, 9]}
+{"q": 73, "w": "gold", "u": "passage", "a": "Nanjing", "em": 1.0, "f1": 1.0, "pt": 750, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 883, "w": "dense", "u": "passage", "a": "1933", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 883, "w": "dense", "u": "sentence", "a": "1971", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 883, "w": "graph-gpt", "u": "passage", "a": "1933", "em": 0.0, "f1": 0.0, "pt": 580, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 883, "w": "graph-gpt", "u": "sentence", "a": "15 December 1950", "em": 1.0, "f1": 1.0, "pt": 580, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 883, "w": "graph-gpt", "u": "triple_gpt", "a": "15 December 1950", "em": 1.0, "f1": 1.0, "pt": 585, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 883, "w": "gold", "u": "passage", "a": "15 December 1950", "em": 1.0, "f1": 1.0, "pt": 409, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 22, "w": "dense", "u": "passage", "a": "Zagazig", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 22, "w": "dense", "u": "sentence", "a": "King Edward's School, Birmingham", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 22, "w": "graph-gpt", "u": "passage", "a": "Birmingham, West Midlands.", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 22, "w": "graph-gpt", "u": "sentence", "a": "University of Glasgow", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 22, "w": "graph-gpt", "u": "triple_gpt", "a": "University of Glasgow", "em": 1.0, "f1": 1.0, "pt": 577, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 22, "w": "gold", "u": "passage", "a": "University of Glasgow", "em": 1.0, "f1": 1.0, "pt": 276, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 840, "w": "dense", "u": "passage", "a": "Theoretical physics", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 840, "w": "dense", "u": "sentence", "a": "Theoretical physics", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 840, "w": "graph-gpt", "u": "passage", "a": "Theoretical physics", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 840, "w": "graph-gpt", "u": "sentence", "a": "Theoretical physics", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 840, "w": "graph-gpt", "u": "triple_gpt", "a": "Physics", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 840, "w": "gold", "u": "passage", "a": "Physics", "em": 0.0, "f1": 0.0, "pt": 225, "s": [0.0, 0.5, 0.0, 2]}
+{"q": 57, "w": "dense", "u": "passage", "a": "Blackfriars Railway Bridge", "em": 0.0, "f1": 0.4, "pt": 573, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 57, "w": "dense", "u": "sentence", "a": "Lejonstr\u00f6msbron", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 8]}
+{"q": 57, "w": "graph-gpt", "u": "passage", "a": "Minneapolis BNSF Rail Bridge", "em": 0.0, "f1": 0.3333333333333333, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 57, "w": "graph-gpt", "u": "sentence", "a": "Lejonstr\u00f6msbron", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.3333333333333333, 0.0, 8]}
+{"q": 57, "w": "graph-gpt", "u": "triple_gpt", "a": "Konrad Adenauer Bridge", "em": 0.0, "f1": 0.4, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 14]}
+{"q": 57, "w": "gold", "u": "passage", "a": "Rialto Bridge", "em": 1.0, "f1": 1.0, "pt": 453, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 724, "w": "dense", "u": "passage", "a": "268 - 208 BC", "em": 0.0, "f1": 0.4, "pt": 575, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 724, "w": "dense", "u": "sentence", "a": "330 BC", "em": 0.0, "f1": 0.5, "pt": 577, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 724, "w": "graph-gpt", "u": "passage", "a": "323 BC", "em": 1.0, "f1": 1.0, "pt": 566, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 724, "w": "graph-gpt", "u": "sentence", "a": "208 BC", "em": 0.0, "f1": 0.5, "pt": 575, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 724, "w": "graph-gpt", "u": "triple_gpt", "a": "323 BC", "em": 1.0, "f1": 1.0, "pt": 576, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 724, "w": "gold", "u": "passage", "a": "323 BC", "em": 1.0, "f1": 1.0, "pt": 566, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 457, "w": "dense", "u": "passage", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 559, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 457, "w": "dense", "u": "sentence", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 579, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 457, "w": "graph-gpt", "u": "passage", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 547, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 457, "w": "graph-gpt", "u": "sentence", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 577, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 457, "w": "graph-gpt", "u": "triple_gpt", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 580, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 457, "w": "gold", "u": "passage", "a": "ATS-6", "em": 1.0, "f1": 1.0, "pt": 351, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 897, "w": "dense", "u": "passage", "a": "Kelowna", "em": 0.0, "f1": 0.0, "pt": 553, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 897, "w": "dense", "u": "sentence", "a": "CHBC", "em": 0.0, "f1": 0.0, "pt": 582, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 897, "w": "graph-gpt", "u": "passage", "a": "CHBC-TV", "em": 0.0, "f1": 0.3333333333333333, "pt": 549, "s": [0.0, 0.5, 1.0, 2]}
+{"q": 897, "w": "graph-gpt", "u": "sentence", "a": "CHBC", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 1.0, 2]}
+{"q": 897, "w": "graph-gpt", "u": "triple_gpt", "a": "CHAT", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.0, 1.0, 4]}
+{"q": 897, "w": "gold", "u": "passage", "a": "CHBC", "em": 0.0, "f1": 0.0, "pt": 593, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 535, "w": "dense", "u": "passage", "a": "630", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 535, "w": "dense", "u": "sentence", "a": "2000", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.0, 0.0, 8]}
+{"q": 535, "w": "graph-gpt", "u": "passage", "a": "2000", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 535, "w": "graph-gpt", "u": "sentence", "a": "15,900", "em": 1.0, "f1": 1.0, "pt": 573, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 535, "w": "graph-gpt", "u": "triple_gpt", "a": "4,600", "em": 0.0, "f1": 0.0, "pt": 572, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 535, "w": "gold", "u": "passage", "a": "15,900", "em": 1.0, "f1": 1.0, "pt": 488, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 880, "w": "dense", "u": "passage", "a": "Firefox", "em": 1.0, "f1": 1.0, "pt": 568, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 880, "w": "dense", "u": "sentence", "a": "Mozilla Firefox", "em": 1.0, "f1": 1.0, "pt": 567, "s": [0.0, 0.5, 1.0, 9]}
+{"q": 880, "w": "graph-gpt", "u": "passage", "a": "Firefox", "em": 1.0, "f1": 1.0, "pt": 562, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 880, "w": "graph-gpt", "u": "sentence", "a": "Firefox", "em": 1.0, "f1": 1.0, "pt": 572, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 880, "w": "graph-gpt", "u": "triple_gpt", "a": "Firefox", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 880, "w": "gold", "u": "passage", "a": "Firefox", "em": 1.0, "f1": 1.0, "pt": 239, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 491, "w": "dense", "u": "passage", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 491, "w": "dense", "u": "sentence", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.6666666666666666, 0.0, 10]}
+{"q": 491, "w": "graph-gpt", "u": "passage", "a": "Southeast", "em": 0.0, "f1": 0.0, "pt": 581, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 491, "w": "graph-gpt", "u": "sentence", "a": "S\u01a1n La Province", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 491, "w": "graph-gpt", "u": "triple_gpt", "a": "Indochina", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.6666666666666666, 0.0, 12]}
+{"q": 491, "w": "gold", "u": "passage", "a": "Southeast", "em": 0.0, "f1": 0.0, "pt": 319, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 453, "w": "dense", "u": "passage", "a": "Bremen", "em": 0.0, "f1": 0.0, "pt": 554, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 453, "w": "dense", "u": "sentence", "a": "Magdeburg", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 453, "w": "graph-gpt", "u": "passage", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 453, "w": "graph-gpt", "u": "sentence", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 453, "w": "graph-gpt", "u": "triple_gpt", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 453, "w": "gold", "u": "passage", "a": "Germany", "em": 0.0, "f1": 0.0, "pt": 859, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 574, "w": "dense", "u": "passage", "a": "Ariana Grande", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 574, "w": "dense", "u": "sentence", "a": "Matt Bennett", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 574, "w": "graph-gpt", "u": "passage", "a": "Ariana Grande", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 574, "w": "graph-gpt", "u": "sentence", "a": "Matt Bennett", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 574, "w": "graph-gpt", "u": "triple_gpt", "a": "Matt Bennett", "em": 1.0, "f1": 1.0, "pt": 569, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 574, "w": "gold", "u": "passage", "a": "Matt Bennett", "em": 1.0, "f1": 1.0, "pt": 629, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 492, "w": "dense", "u": "passage", "a": "George Davis", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.25, 1.0, 2]}
+{"q": 492, "w": "dense", "u": "sentence", "a": "Los Angeles Dodgers", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 1.0, 9]}
+{"q": 492, "w": "graph-gpt", "u": "passage", "a": "Ichiro Suzuki", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.25, 1.0, 3]}
+{"q": 492, "w": "graph-gpt", "u": "sentence", "a": "Ichiro Suzuki", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 492, "w": "graph-gpt", "u": "triple_gpt", "a": "Ichiro Suzuki", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.25, 1.0, 5]}
+{"q": 492, "w": "gold", "u": "passage", "a": "New York Yankees", "em": 0.0, "f1": 0.0, "pt": 536, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 205, "w": "dense", "u": "passage", "a": "1958", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 205, "w": "dense", "u": "sentence", "a": "1959", "em": 0.0, "f1": 0.5, "pt": 583, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 205, "w": "graph-gpt", "u": "passage", "a": "1959", "em": 0.0, "f1": 0.5, "pt": 556, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 205, "w": "graph-gpt", "u": "sentence", "a": "1959", "em": 0.0, "f1": 0.5, "pt": 582, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 205, "w": "graph-gpt", "u": "triple_gpt", "a": "1959", "em": 0.0, "f1": 0.5, "pt": 586, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 205, "w": "gold", "u": "passage", "a": "1959", "em": 0.0, "f1": 0.5, "pt": 316, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 179, "w": "dense", "u": "passage", "a": "Collin County", "em": 0.0, "f1": 0.5, "pt": 584, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 179, "w": "dense", "u": "sentence", "a": "North Carolina", "em": 0.0, "f1": 0.3333333333333333, "pt": 584, "s": [0.0, 0.25, 0.0, 14]}
+{"q": 179, "w": "graph-gpt", "u": "passage", "a": "Ramsey County", "em": 0.0, "f1": 0.5, "pt": 585, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 179, "w": "graph-gpt", "u": "sentence", "a": "Collin County", "em": 0.0, "f1": 0.5, "pt": 582, "s": [0.0, 0.25, 0.0, 11]}
+{"q": 179, "w": "graph-gpt", "u": "triple_gpt", "a": "Mecklenburg County", "em": 0.0, "f1": 0.5, "pt": 582, "s": [0.0, 0.25, 0.0, 13]}
+{"q": 179, "w": "gold", "u": "passage", "a": "Richland County", "em": 1.0, "f1": 1.0, "pt": 377, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 893, "w": "dense", "u": "passage", "a": "1775", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 893, "w": "dense", "u": "sentence", "a": "1775 -- 1783", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 893, "w": "graph-gpt", "u": "passage", "a": "16 December 1944", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 893, "w": "graph-gpt", "u": "sentence", "a": "16 December 1944", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 893, "w": "graph-gpt", "u": "triple_gpt", "a": "16 December 1944", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 893, "w": "gold", "u": "passage", "a": "10 July -- 31 October 1940 (3 months and 3 weeks)", "em": 0.0, "f1": 0.6666666666666666, "pt": 421, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 40, "w": "dense", "u": "passage", "a": "Indonesia, Timor Leste", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 40, "w": "dense", "u": "sentence", "a": "Central African Republic, Indonesia\u2013Timor Leste", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 40, "w": "graph-gpt", "u": "passage", "a": "Bustami's birth country: Central African Republic", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 40, "w": "graph-gpt", "u": "sentence", "a": "Central African Republic", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 40, "w": "graph-gpt", "u": "triple_gpt", "a": "Central African Republic", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 40, "w": "gold", "u": "passage", "a": "Indonesia, Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 903, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 726, "w": "dense", "u": "passage", "a": "1976", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.6666666666666666, 0.0, 3]}
+{"q": 726, "w": "dense", "u": "sentence", "a": "1976", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 726, "w": "graph-gpt", "u": "passage", "a": "1976", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.6666666666666666, 0.0, 3]}
+{"q": 726, "w": "graph-gpt", "u": "sentence", "a": "1976", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 726, "w": "graph-gpt", "u": "triple_gpt", "a": "1908", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.6666666666666666, 0.0, 11]}
+{"q": 726, "w": "gold", "u": "passage", "a": "1 December 2010", "em": 1.0, "f1": 1.0, "pt": 702, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 810, "w": "dense", "u": "passage", "a": "Randolph County, Illinois", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 810, "w": "dense", "u": "sentence", "a": "\u0160iauliai", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 14]}
+{"q": 810, "w": "graph-gpt", "u": "passage", "a": "Kaskaskia", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 810, "w": "graph-gpt", "u": "sentence", "a": "\u0160iauliai", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.25, 0.0, 11]}
+{"q": 810, "w": "graph-gpt", "u": "triple_gpt", "a": "Saint Paul", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 16]}
+{"q": 810, "w": "gold", "u": "passage", "a": "Wisconsin", "em": 0.0, "f1": 0.0, "pt": 435, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 419, "w": "dense", "u": "passage", "a": "Walt Disney", "em": 1.0, "f1": 1.0, "pt": 562, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 419, "w": "dense", "u": "sentence", "a": "Walt Disney", "em": 1.0, "f1": 1.0, "pt": 569, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 419, "w": "graph-gpt", "u": "passage", "a": "Walt Disney and Ub Iwerks", "em": 0.0, "f1": 0.5714285714285714, "pt": 557, "s": [0.0, 0.0, 1.0, 3]}
+{"q": 419, "w": "graph-gpt", "u": "sentence", "a": "Lillian Disney", "em": 0.0, "f1": 0.5, "pt": 567, "s": [0.0, 0.0, 1.0, 4]}
+{"q": 419, "w": "graph-gpt", "u": "triple_gpt", "a": "Minnie Mouse", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.0, 1.0, 5]}
+{"q": 419, "w": "gold", "u": "passage", "a": "Walt Disney", "em": 1.0, "f1": 1.0, "pt": 234, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 845, "w": "dense", "u": "passage", "a": "1949", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 845, "w": "dense", "u": "sentence", "a": "1998", "em": 0.0, "f1": 0.0, "pt": 582, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 845, "w": "graph-gpt", "u": "passage", "a": "1998", "em": 0.0, "f1": 0.0, "pt": 551, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 845, "w": "graph-gpt", "u": "sentence", "a": "1998", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 845, "w": "graph-gpt", "u": "triple_gpt", "a": "400 years", "em": 0.0, "f1": 0.8, "pt": 585, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 845, "w": "gold", "u": "passage", "a": "1927-1421", "em": 0.0, "f1": 0.0, "pt": 913, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 79, "w": "dense", "u": "passage", "a": "2012-13", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 79, "w": "dense", "u": "sentence", "a": "1923", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 79, "w": "graph-gpt", "u": "passage", "a": "1901", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 79, "w": "graph-gpt", "u": "sentence", "a": "1923", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 79, "w": "graph-gpt", "u": "triple_gpt", "a": "1998", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 79, "w": "gold", "u": "passage", "a": "2015", "em": 0.0, "f1": 0.0, "pt": 804, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 784, "w": "dense", "u": "passage", "a": "Pakistan", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 784, "w": "dense", "u": "sentence", "a": "India", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 784, "w": "graph-gpt", "u": "passage", "a": "Pakistan", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 784, "w": "graph-gpt", "u": "sentence", "a": "Pakistan", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 784, "w": "graph-gpt", "u": "triple_gpt", "a": "England", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 784, "w": "gold", "u": "passage", "a": "207.77 million", "em": 0.0, "f1": 0.8571428571428571, "pt": 331, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 690, "w": "dense", "u": "passage", "a": "Saint Paul, Minnesota", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 690, "w": "dense", "u": "sentence", "a": "Saint Paul, Minnesota", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.25, 0.0, 13]}
+{"q": 690, "w": "graph-gpt", "u": "passage", "a": "Saint Paul, Minnesota", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 1.0, 5]}
+{"q": 690, "w": "graph-gpt", "u": "sentence", "a": "Dallas", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 1.0, 6]}
+{"q": 690, "w": "graph-gpt", "u": "triple_gpt", "a": "Arlington", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 690, "w": "gold", "u": "passage", "a": "Appleton", "em": 0.0, "f1": 0.0, "pt": 395, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 503, "w": "dense", "u": "passage", "a": "Pima County", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 503, "w": "dense", "u": "sentence", "a": "Washington", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 503, "w": "graph-gpt", "u": "passage", "a": "Pima County", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 503, "w": "graph-gpt", "u": "sentence", "a": "Tucson, Arizona", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 503, "w": "graph-gpt", "u": "triple_gpt", "a": "Pima County", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.6666666666666666, 0.0, 12]}
+{"q": 503, "w": "gold", "u": "passage", "a": "Pima County, Arizona", "em": 0.0, "f1": 0.0, "pt": 354, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 157, "w": "dense", "u": "passage", "a": "2008-2009", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 157, "w": "dense", "u": "sentence", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.6666666666666666, 1.0, 14]}
+{"q": 157, "w": "graph-gpt", "u": "passage", "a": "1898", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 157, "w": "graph-gpt", "u": "sentence", "a": "1970s", "em": 1.0, "f1": 1.0, "pt": 579, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 157, "w": "graph-gpt", "u": "triple_gpt", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 157, "w": "gold", "u": "passage", "a": "1970s", "em": 1.0, "f1": 1.0, "pt": 371, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 752, "w": "dense", "u": "passage", "a": "1948", "em": 0.0, "f1": 0.0, "pt": 541, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 752, "w": "dense", "u": "sentence", "a": "720 BCE", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 752, "w": "graph-gpt", "u": "passage", "a": "1948", "em": 0.0, "f1": 0.0, "pt": 541, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 752, "w": "graph-gpt", "u": "sentence", "a": "1918", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 752, "w": "graph-gpt", "u": "triple_gpt", "a": "1948", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 752, "w": "gold", "u": "passage", "a": "1932", "em": 1.0, "f1": 1.0, "pt": 945, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 680, "w": "dense", "u": "passage", "a": "Nevada", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 680, "w": "dense", "u": "sentence", "a": "Melbourne", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.25, 0.0, 11]}
+{"q": 680, "w": "graph-gpt", "u": "passage", "a": "Newton\u2013Jenney Party", "em": 0.0, "f1": 0.0, "pt": 547, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 680, "w": "graph-gpt", "u": "sentence", "a": "Phoenix", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 680, "w": "graph-gpt", "u": "triple_gpt", "a": "Millwood", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 680, "w": "gold", "u": "passage", "a": "Sacramento", "em": 0.0, "f1": 0.0, "pt": 431, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 242, "w": "dense", "u": "passage", "a": "6 August 2010", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 242, "w": "dense", "u": "sentence", "a": "June 15, 1973", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 242, "w": "graph-gpt", "u": "passage", "a": "1 January 1986", "em": 1.0, "f1": 1.0, "pt": 558, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 242, "w": "graph-gpt", "u": "sentence", "a": "6 March 1970", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 242, "w": "graph-gpt", "u": "triple_gpt", "a": "1979", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 14]}
+{"q": 242, "w": "gold", "u": "passage", "a": "1 January 1986", "em": 1.0, "f1": 1.0, "pt": 243, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 805, "w": "dense", "u": "passage", "a": "Philadelphia", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 805, "w": "dense", "u": "sentence", "a": "Philadelphia", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 805, "w": "graph-gpt", "u": "passage", "a": "Los Angeles", "em": 0.0, "f1": 0.0, "pt": 557, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 805, "w": "graph-gpt", "u": "sentence", "a": "Toronto", "em": 0.0, "f1": 0.5, "pt": 579, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 805, "w": "graph-gpt", "u": "triple_gpt", "a": "Los Angeles", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 805, "w": "gold", "u": "passage", "a": "Toronto Coach Terminal", "em": 1.0, "f1": 1.0, "pt": 345, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 259, "w": "dense", "u": "passage", "a": "Sea, Air, and Land", "em": 1.0, "f1": 1.0, "pt": 583, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 259, "w": "dense", "u": "sentence", "a": "Special Operations Force", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 1.0, 9]}
+{"q": 259, "w": "graph-gpt", "u": "passage", "a": "Special Operations Force", "em": 0.0, "f1": 0.0, "pt": 564, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 259, "w": "graph-gpt", "u": "sentence", "a": "Sea, Air, and Land", "em": 1.0, "f1": 1.0, "pt": 582, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 259, "w": "graph-gpt", "u": "triple_gpt", "a": "SEAL stands for Navy SEAL.", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 0.0, 14]}
+{"q": 259, "w": "gold", "u": "passage", "a": "Sea, Air, and Land", "em": 1.0, "f1": 1.0, "pt": 381, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 280, "w": "dense", "u": "passage", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.3333333333333333, 1.0, 3]}
+{"q": 280, "w": "dense", "u": "sentence", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 592, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 280, "w": "graph-gpt", "u": "passage", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 280, "w": "graph-gpt", "u": "sentence", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 597, "s": [0.0, 0.3333333333333333, 1.0, 3]}
+{"q": 280, "w": "graph-gpt", "u": "triple_gpt", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 595, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 280, "w": "gold", "u": "passage", "a": "Al - Hind", "em": 0.0, "f1": 0.0, "pt": 717, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 304, "w": "dense", "u": "passage", "a": "Audrey Hepburn", "em": 0.0, "f1": 0.0, "pt": 556, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 304, "w": "dense", "u": "sentence", "a": "Andrea Dotti", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 304, "w": "graph-gpt", "u": "passage", "a": "Audrey Hepburn", "em": 0.0, "f1": 0.0, "pt": 539, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 304, "w": "graph-gpt", "u": "sentence", "a": "George Peppard", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 304, "w": "graph-gpt", "u": "triple_gpt", "a": "Audrey Hepburn", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 304, "w": "gold", "u": "passage", "a": "Sherry Boucher", "em": 1.0, "f1": 1.0, "pt": 155, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 332, "w": "dense", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 582, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 332, "w": "dense", "u": "sentence", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 580, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 332, "w": "graph-gpt", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 582, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 332, "w": "graph-gpt", "u": "sentence", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 586, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 332, "w": "graph-gpt", "u": "triple_gpt", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 585, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 332, "w": "gold", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 335, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 554, "w": "dense", "u": "passage", "a": "Denny Hamlin", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 554, "w": "dense", "u": "sentence", "a": "Terri Utley", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.25, 0.0, 13]}
+{"q": 554, "w": "graph-gpt", "u": "passage", "a": "Denny Hamlin", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 554, "w": "graph-gpt", "u": "sentence", "a": "Richmond, Virginia", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 0.0, 8]}
+{"q": 554, "w": "graph-gpt", "u": "triple_gpt", "a": "Clark Terry", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.25, 0.0, 10]}
+{"q": 554, "w": "gold", "u": "passage", "a": "Charles Mingus", "em": 0.0, "f1": 0.0, "pt": 514, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 802, "w": "dense", "u": "passage", "a": "Arizona, Texas", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 802, "w": "dense", "u": "sentence", "a": "Butte County, California", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.25, 0.0, 11]}
+{"q": 802, "w": "graph-gpt", "u": "passage", "a": "Texas", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 802, "w": "graph-gpt", "u": "sentence", "a": "Los Angeles, California", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 802, "w": "graph-gpt", "u": "triple_gpt", "a": "San Fernando Valley", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 9]}
+{"q": 802, "w": "gold", "u": "passage", "a": "Sacramento, CA", "em": 0.0, "f1": 0.0, "pt": 307, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 532, "w": "dense", "u": "passage", "a": "Tommy Trouble and the Magic Marble", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 532, "w": "dense", "u": "sentence", "a": "Chitty-Chitty-Bang-Bang", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 532, "w": "graph-gpt", "u": "passage", "a": "Shrek!", "em": 0.0, "f1": 0.0, "pt": 567, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 532, "w": "graph-gpt", "u": "sentence", "a": "Rosetta Pebble", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 532, "w": "graph-gpt", "u": "triple_gpt", "a": "Shrek", "em": 0.0, "f1": 0.0, "pt": 575, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 532, "w": "gold", "u": "passage", "a": "Doctor De Soto", "em": 1.0, "f1": 1.0, "pt": 157, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 823, "w": "dense", "u": "passage", "a": "Aqqala County, Golestan Province, Iran.", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 823, "w": "dense", "u": "sentence", "a": "Iran", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 823, "w": "graph-gpt", "u": "passage", "a": "Aqqala County, Golestan Province, Iran.", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 823, "w": "graph-gpt", "u": "sentence", "a": "Iran", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 823, "w": "graph-gpt", "u": "triple_gpt", "a": "Iran", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 823, "w": "gold", "u": "passage", "a": "Aqqala County, Golestan Province, Iran.", "em": 0.0, "f1": 0.0, "pt": 226, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 948, "w": "dense", "u": "passage", "a": "1955", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 948, "w": "dense", "u": "sentence", "a": "1955", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.0, 0.0, 8]}
+{"q": 948, "w": "graph-gpt", "u": "passage", "a": "1955", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 948, "w": "graph-gpt", "u": "sentence", "a": "1955", "em": 0.0, "f1": 0.0, "pt": 592, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 948, "w": "graph-gpt", "u": "triple_gpt", "a": "1955", "em": 0.0, "f1": 0.0, "pt": 593, "s": [0.0, 0.0, 0.0, 9]}
+{"q": 948, "w": "gold", "u": "passage", "a": "1990", "em": 1.0, "f1": 1.0, "pt": 525, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 399, "w": "dense", "u": "passage", "a": "1994", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 399, "w": "dense", "u": "sentence", "a": "2004", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.3333333333333333, 0.0, 10]}
+{"q": 399, "w": "graph-gpt", "u": "passage", "a": "2004", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 399, "w": "graph-gpt", "u": "sentence", "a": "2009", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 399, "w": "graph-gpt", "u": "triple_gpt", "a": "2010", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.3333333333333333, 0.0, 10]}
+{"q": 399, "w": "gold", "u": "passage", "a": "2007", "em": 0.0, "f1": 0.0, "pt": 441, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 488, "w": "dense", "u": "passage", "a": "Mia Thermopolis", "em": 0.0, "f1": 0.0, "pt": 578, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 488, "w": "dense", "u": "sentence", "a": "Mia Thermopolis", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 488, "w": "graph-gpt", "u": "passage", "a": "Mia Thermopolis", "em": 0.0, "f1": 0.0, "pt": 558, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 488, "w": "graph-gpt", "u": "sentence", "a": "Mia Thermopolis", "em": 0.0, "f1": 0.0, "pt": 580, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 488, "w": "graph-gpt", "u": "triple_gpt", "a": "Ruby Daly", "em": 0.0, "f1": 0.0, "pt": 577, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 488, "w": "gold", "u": "passage", "a": "Julie Andrews", "em": 0.0, "f1": 0.0, "pt": 273, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 335, "w": "dense", "u": "passage", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 537, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 335, "w": "dense", "u": "sentence", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 1.0, 10]}
+{"q": 335, "w": "graph-gpt", "u": "passage", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 335, "w": "graph-gpt", "u": "sentence", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 578, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 335, "w": "graph-gpt", "u": "triple_gpt", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 335, "w": "gold", "u": "passage", "a": "Thomas Paine", "em": 0.0, "f1": 0.0, "pt": 314, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 119, "w": "dense", "u": "passage", "a": "Ben Castle", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 119, "w": "dense", "u": "sentence", "a": "Oliver Castle", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 119, "w": "graph-gpt", "u": "passage", "a": "Roy Castle", "em": 0.0, "f1": 0.0, "pt": 547, "s": [0.0, 0.6666666666666666, 0.0, 7]}
+{"q": 119, "w": "graph-gpt", "u": "sentence", "a": "Ben Castle", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.6666666666666666, 0.0, 9]}
+{"q": 119, "w": "graph-gpt", "u": "triple_gpt", "a": "Studio 606", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.6666666666666666, 0.0, 17]}
+{"q": 119, "w": "gold", "u": "passage", "a": "Casa Loma", "em": 1.0, "f1": 1.0, "pt": 296, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 759, "w": "dense", "u": "passage", "a": "Roberto Marinho", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 759, "w": "dense", "u": "sentence", "a": "Pedro \u00c1lvares Cabral", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.75, 1.0, 9]}
+{"q": 759, "w": "graph-gpt", "u": "passage", "a": "Pedro \u00c1lvares Cabral", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 759, "w": "graph-gpt", "u": "sentence", "a": "Pedro \u00c1lvares Cabral", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 759, "w": "graph-gpt", "u": "triple_gpt", "a": "Pedro \u00c1lvares Cabral", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 759, "w": "gold", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 415, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 378, "w": "dense", "u": "passage", "a": "University of Minnesota", "em": 0.0, "f1": 0.4, "pt": 573, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 378, "w": "dense", "u": "sentence", "a": "Cornell University School of Industrial and Labor Relations", "em": 0.0, "f1": 0.4, "pt": 579, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 378, "w": "graph-gpt", "u": "passage", "a": "Wayne State University", "em": 0.0, "f1": 0.4, "pt": 578, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 378, "w": "graph-gpt", "u": "sentence", "a": "Wayne State University", "em": 0.0, "f1": 0.4, "pt": 578, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 378, "w": "graph-gpt", "u": "triple_gpt", "a": "Walter P. Reuther Library", "em": 0.0, "f1": 0.0, "pt": 581, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 378, "w": "gold", "u": "passage", "a": "Cornell University School of Industrial and Labor Relations", "em": 0.0, "f1": 0.4, "pt": 195, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 531, "w": "dense", "u": "passage", "a": "Ken Epp belongs to the Conservative Party of Canada.", "em": 0.0, "f1": 0.0, "pt": 543, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 531, "w": "dense", "u": "sentence", "a": "Conservative Party of Canada", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 531, "w": "graph-gpt", "u": "passage", "a": "Conservative Party of Canada", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 531, "w": "graph-gpt", "u": "sentence", "a": "2017 Conservative Party of Canada leadership election:", "em": 0.0, "f1": 0.0, "pt": 570, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 531, "w": "graph-gpt", "u": "triple_gpt", "a": "Stephen Harper", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 531, "w": "gold", "u": "passage", "a": "Ken Epp belongs to the Conservative Party of Canada.", "em": 0.0, "f1": 0.0, "pt": 392, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 983, "w": "dense", "u": "passage", "a": "Larry Norman", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 983, "w": "dense", "u": "sentence", "a": "Playground Music Scandinavia", "em": 0.0, "f1": 0.4, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 14]}
+{"q": 983, "w": "graph-gpt", "u": "passage", "a": "Jive Records", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 983, "w": "graph-gpt", "u": "sentence", "a": "Mercury Nashville Records", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 983, "w": "graph-gpt", "u": "triple_gpt", "a": "DeSoto Records", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 983, "w": "gold", "u": "passage", "a": "Warner Music Group", "em": 1.0, "f1": 1.0, "pt": 363, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 327, "w": "dense", "u": "passage", "a": "James Clavell", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 327, "w": "dense", "u": "sentence", "a": "Aaron Spelling", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 327, "w": "graph-gpt", "u": "passage", "a": "John Brophy", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 327, "w": "graph-gpt", "u": "sentence", "a": "John Brophy", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 327, "w": "graph-gpt", "u": "triple_gpt", "a": "John Brophy", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 327, "w": "gold", "u": "passage", "a": "Min Zhou and Carl L. Bankston III", "em": 0.0, "f1": 0.6, "pt": 456, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 379, "w": "dense", "u": "passage", "a": "2007", "em": 0.0, "f1": 0.0, "pt": 544, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 379, "w": "dense", "u": "sentence", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 580, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 379, "w": "graph-gpt", "u": "passage", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 566, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 379, "w": "graph-gpt", "u": "sentence", "a": "1973", "em": 0.0, "f1": 0.0, "pt": 578, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 379, "w": "graph-gpt", "u": "triple_gpt", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 579, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 379, "w": "gold", "u": "passage", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 513, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 725, "w": "dense", "u": "passage", "a": "1861", "em": 0.0, "f1": 0.0, "pt": 550, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 725, "w": "dense", "u": "sentence", "a": "Queen Victoria withdrew from public life and left Buckingham Palace to live at Windsor Castle, Balmoral Castle and Osborne House.", "em": 0.0, "f1": 0.09523809523809523, "pt": 579, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 725, "w": "graph-gpt", "u": "passage", "a": "1892", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 725, "w": "graph-gpt", "u": "sentence", "a": "Queen withdrew from public life and left Buckingham Palace to live at Windsor Castle, Balmoral Castle and Osborne House.", "em": 0.0, "f1": 0.1, "pt": 579, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 725, "w": "graph-gpt", "u": "triple_gpt", "a": "Queen Victoria received the quilt in the year 1892", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 725, "w": "gold", "u": "passage", "a": "1892", "em": 0.0, "f1": 0.0, "pt": 346, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 58, "w": "dense", "u": "passage", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 567, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 58, "w": "dense", "u": "sentence", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 578, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 58, "w": "graph-gpt", "u": "passage", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 568, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 58, "w": "graph-gpt", "u": "sentence", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 577, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 58, "w": "graph-gpt", "u": "triple_gpt", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 578, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 58, "w": "gold", "u": "passage", "a": "Helen Pitts Douglass", "em": 1.0, "f1": 1.0, "pt": 250, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 415, "w": "dense", "u": "passage", "a": "Philadelphia", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 415, "w": "dense", "u": "sentence", "a": "Philadelphia", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 415, "w": "graph-gpt", "u": "passage", "a": "Darlings, Kevin Drew, Adelaide, South Australia.", "em": 0.0, "f1": 0.0, "pt": 550, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 415, "w": "graph-gpt", "u": "sentence", "a": "Melbourne", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 415, "w": "graph-gpt", "u": "triple_gpt", "a": "Darling Downs", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 415, "w": "gold", "u": "passage", "a": "Toronto, Ontario, Canada.", "em": 0.0, "f1": 0.3333333333333333, "pt": 331, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 311, "w": "dense", "u": "passage", "a": "Cincinnati, Ohio", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 311, "w": "dense", "u": "sentence", "a": "Ohio River", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.5, 1.0, 13]}
+{"q": 311, "w": "graph-gpt", "u": "passage", "a": "Ohio River", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 311, "w": "graph-gpt", "u": "sentence", "a": "Ohio River", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.75, 1.0, 9]}
+{"q": 311, "w": "graph-gpt", "u": "triple_gpt", "a": "Ohio River", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 311, "w": "gold", "u": "passage", "a": "Mississippi River", "em": 0.0, "f1": 0.0, "pt": 442, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 260, "w": "dense", "u": "passage", "a": "Mickey's Safari in Letterland", "em": 0.0, "f1": 0.25, "pt": 578, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 260, "w": "dense", "u": "sentence", "a": "Mickey's Safari in Letterland", "em": 0.0, "f1": 0.25, "pt": 577, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 260, "w": "graph-gpt", "u": "passage", "a": "Mickey's Safari in Letterland", "em": 0.0, "f1": 0.25, "pt": 578, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 260, "w": "graph-gpt", "u": "sentence", "a": "Mickey's Safari in Letterland", "em": 0.0, "f1": 0.25, "pt": 576, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 260, "w": "graph-gpt", "u": "triple_gpt", "a": "Mickey's Safari in Letterland", "em": 0.0, "f1": 0.25, "pt": 577, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 260, "w": "gold", "u": "passage", "a": "Mickey Mouse Club", "em": 1.0, "f1": 1.0, "pt": 371, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 67, "w": "dense", "u": "passage", "a": "Karen Tandy", "em": 0.0, "f1": 0.0, "pt": 558, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 67, "w": "dense", "u": "sentence", "a": "Karen Tandy", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 67, "w": "graph-gpt", "u": "passage", "a": "NSA", "em": 0.0, "f1": 0.0, "pt": 544, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 67, "w": "graph-gpt", "u": "sentence", "a": "Karen Tandy", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 67, "w": "graph-gpt", "u": "triple_gpt", "a": "National Security Agency", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 21]}
+{"q": 67, "w": "gold", "u": "passage", "a": "Richard Nixon", "em": 0.0, "f1": 0.0, "pt": 582, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 593, "w": "dense", "u": "passage", "a": "Armor for Sleep", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 593, "w": "dense", "u": "sentence", "a": "Danken Jones", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 593, "w": "graph-gpt", "u": "passage", "a": "Chihuahua", "em": 0.0, "f1": 0.0, "pt": 542, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 593, "w": "graph-gpt", "u": "sentence", "a": "Terringzean Castle", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 593, "w": "graph-gpt", "u": "triple_gpt", "a": "Armor for Sleep", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.6666666666666666, 0.0, 15]}
+{"q": 593, "w": "gold", "u": "passage", "a": "Casa Loma", "em": 1.0, "f1": 1.0, "pt": 343, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 227, "w": "dense", "u": "passage", "a": "King's College, Cambridge", "em": 0.0, "f1": 0.3333333333333333, "pt": 566, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 227, "w": "dense", "u": "sentence", "a": "Cambridge", "em": 0.0, "f1": 0.0, "pt": 569, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 227, "w": "graph-gpt", "u": "passage", "a": "Eton College", "em": 1.0, "f1": 1.0, "pt": 537, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 227, "w": "graph-gpt", "u": "sentence", "a": "King's College, Cambridge", "em": 0.0, "f1": 0.3333333333333333, "pt": 568, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 227, "w": "graph-gpt", "u": "triple_gpt", "a": "Eton College", "em": 1.0, "f1": 1.0, "pt": 569, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 227, "w": "gold", "u": "passage", "a": "Eton College and King's College, Cambridge.", "em": 0.0, "f1": 0.4444444444444444, "pt": 300, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 909, "w": "dense", "u": "passage", "a": "David Small", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 909, "w": "dense", "u": "sentence", "a": "Sarah Stewart", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.0, 0.0, 12]}
+{"q": 909, "w": "graph-gpt", "u": "passage", "a": "Elizabeth II", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 909, "w": "graph-gpt", "u": "sentence", "a": "Elizabeth II", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 909, "w": "graph-gpt", "u": "triple_gpt", "a": "Elizabeth II", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 909, "w": "gold", "u": "passage", "a": "Elizabeth II", "em": 0.0, "f1": 0.0, "pt": 409, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 783, "w": "dense", "u": "passage", "a": "Susan Sarandon", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 783, "w": "dense", "u": "sentence", "a": "Susan Sarandon", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 783, "w": "graph-gpt", "u": "passage", "a": "Eva Amurri", "em": 1.0, "f1": 1.0, "pt": 541, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 783, "w": "graph-gpt", "u": "sentence", "a": "Susan Sarandon", "em": 0.0, "f1": 0.0, "pt": 577, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 783, "w": "graph-gpt", "u": "triple_gpt", "a": "Susan Sarandon", "em": 0.0, "f1": 0.0, "pt": 580, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 783, "w": "gold", "u": "passage", "a": "Eva Amurri", "em": 1.0, "f1": 1.0, "pt": 233, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 62, "w": "dense", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 62, "w": "dense", "u": "sentence", "a": "Medieval Latin", "em": 1.0, "f1": 1.0, "pt": 577, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 62, "w": "graph-gpt", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 62, "w": "graph-gpt", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 581, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 62, "w": "graph-gpt", "u": "triple_gpt", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 62, "w": "gold", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 502, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 262, "w": "dense", "u": "passage", "a": "Edgar Award", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 262, "w": "dense", "u": "sentence", "a": "Edgar Award", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 15]}
+{"q": 262, "w": "graph-gpt", "u": "passage", "a": "Pulitzer Prize for Drama", "em": 1.0, "f1": 1.0, "pt": 560, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 262, "w": "graph-gpt", "u": "sentence", "a": "Pulitzer Prize for Drama", "em": 1.0, "f1": 1.0, "pt": 575, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 262, "w": "graph-gpt", "u": "triple_gpt", "a": "Pulitzer Prize for Drama", "em": 1.0, "f1": 1.0, "pt": 573, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 262, "w": "gold", "u": "passage", "a": "Pulitzer Prize for Drama", "em": 1.0, "f1": 1.0, "pt": 413, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 937, "w": "dense", "u": "passage", "a": "17 June 1997", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 937, "w": "dense", "u": "sentence", "a": "George Robey's line \"Archibald, certainly not!\"", "em": 0.0, "f1": 0.6, "pt": 578, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 937, "w": "graph-gpt", "u": "passage", "a": "George Robey's line \"Archibald, certainly not!\"", "em": 0.0, "f1": 0.6, "pt": 564, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 937, "w": "graph-gpt", "u": "sentence", "a": "George Robey", "em": 0.0, "f1": 0.0, "pt": 578, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 937, "w": "graph-gpt", "u": "triple_gpt", "a": "George Robey", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 937, "w": "gold", "u": "passage", "a": "George Robey's line \"Archibald, certainly not!\"", "em": 0.0, "f1": 0.6, "pt": 328, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 176, "w": "dense", "u": "passage", "a": "1445-1450", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 176, "w": "dense", "u": "sentence", "a": "1929", "em": 0.0, "f1": 0.5, "pt": 585, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 176, "w": "graph-gpt", "u": "passage", "a": "15th century", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 176, "w": "graph-gpt", "u": "sentence", "a": "15th century", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 176, "w": "graph-gpt", "u": "triple_gpt", "a": "1983", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 176, "w": "gold", "u": "passage", "a": "1929", "em": 0.0, "f1": 0.5, "pt": 282, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 618, "w": "dense", "u": "passage", "a": "North Pole", "em": 0.0, "f1": 0.3333333333333333, "pt": 570, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 618, "w": "dense", "u": "sentence", "a": "Rudolph the Red-Nosed Reindeer: Rudolph is usually depicted as the lead reindeer pulling Santa's", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 618, "w": "graph-gpt", "u": "passage", "a": "Rudolph the Red-Nosed Reindeer lives in Rudolph, Wisconsin.", "em": 0.0, "f1": 0.0, "pt": 537, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 618, "w": "graph-gpt", "u": "sentence", "a": "Rudolph (town), Wisconsin", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 618, "w": "graph-gpt", "u": "triple_gpt", "a": "Wisconsin", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 618, "w": "gold", "u": "passage", "a": "North Pole", "em": 0.0, "f1": 0.3333333333333333, "pt": 341, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 276, "w": "dense", "u": "passage", "a": "Mickey Mantle", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 276, "w": "dense", "u": "sentence", "a": "Denver Zephyrs", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.0, 0.0, 10]}
+{"q": 276, "w": "graph-gpt", "u": "passage", "a": "1983 America's Cup", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 276, "w": "graph-gpt", "u": "sentence", "a": "1916 New York Giants", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 276, "w": "graph-gpt", "u": "triple_gpt", "a": "New York Giants", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 276, "w": "gold", "u": "passage", "a": "Boston Red Sox", "em": 0.0, "f1": 0.0, "pt": 694, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 551, "w": "dense", "u": "passage", "a": "Avex Trax", "em": 0.0, "f1": 0.0, "pt": 538, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 551, "w": "dense", "u": "sentence", "a": "Interscope Records", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 551, "w": "graph-gpt", "u": "passage", "a": "Avex Trax", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 551, "w": "graph-gpt", "u": "sentence", "a": "Hawk Nelson Is My Friend", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 551, "w": "graph-gpt", "u": "triple_gpt", "a": "Hawk Nelson", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 551, "w": "gold", "u": "passage", "a": "Fair Trade Services", "em": 1.0, "f1": 1.0, "pt": 269, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 493, "w": "dense", "u": "passage", "a": "The Cleveland Browns", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 493, "w": "dense", "u": "sentence", "a": "Ichiro Suzuki", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.3333333333333333, 0.0, 10]}
+{"q": 493, "w": "graph-gpt", "u": "passage", "a": "Denver Broncos", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 493, "w": "graph-gpt", "u": "sentence", "a": "Ichiro Suzuki", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 493, "w": "graph-gpt", "u": "triple_gpt", "a": "Denver Broncos", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 493, "w": "gold", "u": "passage", "a": "Pete Rose", "em": 1.0, "f1": 1.0, "pt": 366, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 932, "w": "dense", "u": "passage", "a": "Milwaukee Bucks", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 932, "w": "dense", "u": "sentence", "a": "Milwaukee Hawks", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 932, "w": "graph-gpt", "u": "passage", "a": "Houston Rockets", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 932, "w": "graph-gpt", "u": "sentence", "a": "Houston Rockets", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 932, "w": "graph-gpt", "u": "triple_gpt", "a": "Markelle Fultz", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 932, "w": "gold", "u": "passage", "a": "Portland Trail Blazers", "em": 0.0, "f1": 0.0, "pt": 418, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 246, "w": "dense", "u": "passage", "a": "Corinthia", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 246, "w": "dense", "u": "sentence", "a": "Greek mythology", "em": 1.0, "f1": 1.0, "pt": 575, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 246, "w": "graph-gpt", "u": "passage", "a": "Sicyon", "em": 0.0, "f1": 0.0, "pt": 570, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 246, "w": "graph-gpt", "u": "sentence", "a": "Greek mythology", "em": 1.0, "f1": 1.0, "pt": 575, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 246, "w": "graph-gpt", "u": "triple_gpt", "a": "Greek mythology", "em": 1.0, "f1": 1.0, "pt": 574, "s": [0.0, 0.5, 1.0, 12]}
+{"q": 246, "w": "gold", "u": "passage", "a": "Sicyon", "em": 0.0, "f1": 0.0, "pt": 375, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 807, "w": "dense", "u": "passage", "a": "Melanie Hamilton", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 807, "w": "dense", "u": "sentence", "a": "Rhett Butler", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 807, "w": "graph-gpt", "u": "passage", "a": "Frank Kennedy", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 807, "w": "graph-gpt", "u": "sentence", "a": "Frank Kennedy", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 807, "w": "graph-gpt", "u": "triple_gpt", "a": "Vivien Leigh", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 807, "w": "gold", "u": "passage", "a": "Rhett Butler", "em": 0.0, "f1": 0.0, "pt": 525, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 841, "w": "dense", "u": "passage", "a": "New York City", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 841, "w": "dense", "u": "sentence", "a": "New York City Subway: Opened in 1904.", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.0, 0.0, 11]}
+{"q": 841, "w": "graph-gpt", "u": "passage", "a": "New Jersey", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 841, "w": "graph-gpt", "u": "sentence", "a": "New Jersey", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 841, "w": "graph-gpt", "u": "triple_gpt", "a": "New Jersey", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 841, "w": "gold", "u": "passage", "a": "Virginia", "em": 0.0, "f1": 0.0, "pt": 755, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 271, "w": "dense", "u": "passage", "a": "University of South Florida (1961 - 1966)", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 271, "w": "dense", "u": "sentence", "a": "University of South Florida", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 271, "w": "graph-gpt", "u": "passage", "a": "University of South Florida", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 271, "w": "graph-gpt", "u": "sentence", "a": "University of South Florida", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 271, "w": "graph-gpt", "u": "triple_gpt", "a": "University of Washington", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 271, "w": "gold", "u": "passage", "a": "16,801", "em": 1.0, "f1": 1.0, "pt": 396, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 202, "w": "dense", "u": "passage", "a": "Dhondo Keshav Karve", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 202, "w": "dense", "u": "sentence", "a": "Raghunath Dhondo Karve", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 202, "w": "graph-gpt", "u": "passage", "a": "Raghunath Dhondo Karve", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 202, "w": "graph-gpt", "u": "sentence", "a": "1891", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 202, "w": "graph-gpt", "u": "triple_gpt", "a": "Raghunath Dhondo Karve", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 202, "w": "gold", "u": "passage", "a": "Raghunath Dhondo Karve", "em": 0.0, "f1": 0.0, "pt": 524, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 225, "w": "dense", "u": "passage", "a": "William Bross Lloyd", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 225, "w": "dense", "u": "sentence", "a": "James Buchanan", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 225, "w": "graph-gpt", "u": "passage", "a": "Paulsdale", "em": 0.0, "f1": 0.0, "pt": 555, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 225, "w": "graph-gpt", "u": "sentence", "a": "Elizabeth Barrett Browning", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 225, "w": "graph-gpt", "u": "triple_gpt", "a": "Virginia Woolf", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 225, "w": "gold", "u": "passage", "a": "Paulsdale", "em": 0.0, "f1": 0.0, "pt": 186, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 320, "w": "dense", "u": "passage", "a": "10 February 1763", "em": 1.0, "f1": 1.0, "pt": 572, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 320, "w": "dense", "u": "sentence", "a": "10 February 1763", "em": 1.0, "f1": 1.0, "pt": 576, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 320, "w": "graph-gpt", "u": "passage", "a": "1755", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 320, "w": "graph-gpt", "u": "sentence", "a": "10 February 1763", "em": 1.0, "f1": 1.0, "pt": 575, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 320, "w": "graph-gpt", "u": "triple_gpt", "a": "10 February 1763", "em": 1.0, "f1": 1.0, "pt": 573, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 320, "w": "gold", "u": "passage", "a": "10 February 1763", "em": 1.0, "f1": 1.0, "pt": 429, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 407, "w": "dense", "u": "passage", "a": "Martin Van Buren", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 407, "w": "dense", "u": "sentence", "a": "Maarten van Buren", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 407, "w": "graph-gpt", "u": "passage", "a": "Dutch", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 407, "w": "graph-gpt", "u": "sentence", "a": "Dutch", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 407, "w": "graph-gpt", "u": "triple_gpt", "a": "Martin Van Buren", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 407, "w": "gold", "u": "passage", "a": "Plymouth, Vermont", "em": 0.0, "f1": 0.5, "pt": 228, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 588, "w": "dense", "u": "passage", "a": "1975", "em": 0.0, "f1": 0.0, "pt": 538, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 588, "w": "dense", "u": "sentence", "a": "1993", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 588, "w": "graph-gpt", "u": "passage", "a": "1978", "em": 0.0, "f1": 0.0, "pt": 537, "s": [0.0, 0.0, 1.0, 6]}
+{"q": 588, "w": "graph-gpt", "u": "sentence", "a": "1975", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 588, "w": "graph-gpt", "u": "triple_gpt", "a": "1978", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.0, 0.0, 9]}
+{"q": 588, "w": "gold", "u": "passage", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 213, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 719, "w": "dense", "u": "passage", "a": "4", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 719, "w": "dense", "u": "sentence", "a": "30,214,303", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 719, "w": "graph-gpt", "u": "passage", "a": "4", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 719, "w": "graph-gpt", "u": "sentence", "a": "3", "em": 0.0, "f1": 0.0, "pt": 593, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 719, "w": "graph-gpt", "u": "triple_gpt", "a": "12", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.25, 0.0, 14]}
+{"q": 719, "w": "gold", "u": "passage", "a": "2", "em": 0.0, "f1": 0.0, "pt": 555, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 229, "w": "dense", "u": "passage", "a": "February 24, 2008", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 229, "w": "dense", "u": "sentence", "a": "December 21, 2013", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 229, "w": "graph-gpt", "u": "passage", "a": "February 24, 2008", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 229, "w": "graph-gpt", "u": "sentence", "a": "13 August 1896", "em": 1.0, "f1": 1.0, "pt": 567, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 229, "w": "graph-gpt", "u": "triple_gpt", "a": "13 August 1896", "em": 1.0, "f1": 1.0, "pt": 571, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 229, "w": "gold", "u": "passage", "a": "13 August 1896", "em": 1.0, "f1": 1.0, "pt": 347, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 799, "w": "dense", "u": "passage", "a": "280 BC - 275 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 564, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 799, "w": "dense", "u": "sentence", "a": "279 BC - 272 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 575, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 799, "w": "graph-gpt", "u": "passage", "a": "280 BC - 279 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 541, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 799, "w": "graph-gpt", "u": "sentence", "a": "280 BC - 279 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 577, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 799, "w": "graph-gpt", "u": "triple_gpt", "a": "279 BC - 280 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 573, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 799, "w": "gold", "u": "passage", "a": "279 BC - 280 BC", "em": 0.0, "f1": 0.3333333333333333, "pt": 231, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 739, "w": "dense", "u": "passage", "a": "Velma Barfield", "em": 0.0, "f1": 0.0, "pt": 532, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 739, "w": "dense", "u": "sentence", "a": "Westphalen, Germany", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 739, "w": "graph-gpt", "u": "passage", "a": "Cologne", "em": 0.0, "f1": 0.0, "pt": 531, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 739, "w": "graph-gpt", "u": "sentence", "a": "Brussels", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 739, "w": "graph-gpt", "u": "triple_gpt", "a": "Philadelphia", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 14]}
+{"q": 739, "w": "gold", "u": "passage", "a": "Amherst, Nova Scotia", "em": 0.0, "f1": 0.5, "pt": 236, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 34, "w": "dense", "u": "passage", "a": "1989", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 34, "w": "dense", "u": "sentence", "a": "1829", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 34, "w": "graph-gpt", "u": "passage", "a": "Bardoli Satyagraha", "em": 0.0, "f1": 0.0, "pt": 556, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 34, "w": "graph-gpt", "u": "sentence", "a": "1920", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 34, "w": "graph-gpt", "u": "triple_gpt", "a": "1829", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 34, "w": "gold", "u": "passage", "a": "Queen Victoria", "em": 0.0, "f1": 0.0, "pt": 452, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 670, "w": "dense", "u": "passage", "a": "July 6, 1983", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 670, "w": "dense", "u": "sentence", "a": "July 6, 1983", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 670, "w": "graph-gpt", "u": "passage", "a": "13\u201315 February 1942", "em": 0.0, "f1": 0.6666666666666666, "pt": 553, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 670, "w": "graph-gpt", "u": "sentence", "a": "July 6, 1983", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 670, "w": "graph-gpt", "u": "triple_gpt", "a": "July 6, 1983", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 670, "w": "gold", "u": "passage", "a": "July 6, 1983", "em": 0.0, "f1": 0.0, "pt": 240, "s": [0.0, 0.5, 0.0, 2]}
+{"q": 717, "w": "dense", "u": "passage", "a": "450", "em": 1.0, "f1": 1.0, "pt": 571, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 717, "w": "dense", "u": "sentence", "a": "12", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 717, "w": "graph-gpt", "u": "passage", "a": "450", "em": 1.0, "f1": 1.0, "pt": 561, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 717, "w": "graph-gpt", "u": "sentence", "a": "450", "em": 1.0, "f1": 1.0, "pt": 575, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 717, "w": "graph-gpt", "u": "triple_gpt", "a": "450", "em": 1.0, "f1": 1.0, "pt": 571, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 717, "w": "gold", "u": "passage", "a": "450", "em": 1.0, "f1": 1.0, "pt": 309, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 108, "w": "dense", "u": "passage", "a": "December 1978", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 108, "w": "dense", "u": "sentence", "a": "December 11, 2008", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 108, "w": "graph-gpt", "u": "passage", "a": "December 1978", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 108, "w": "graph-gpt", "u": "sentence", "a": "December 1978", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 108, "w": "graph-gpt", "u": "triple_gpt", "a": "December 1978", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 108, "w": "gold", "u": "passage", "a": "May 21, 1979", "em": 1.0, "f1": 1.0, "pt": 305, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 693, "w": "dense", "u": "passage", "a": "1886-1888", "em": 0.0, "f1": 0.0, "pt": 546, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 693, "w": "dense", "u": "sentence", "a": "1552-1564", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.6666666666666666, 1.0, 10]}
+{"q": 693, "w": "graph-gpt", "u": "passage", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 543, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 693, "w": "graph-gpt", "u": "sentence", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 586, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 693, "w": "graph-gpt", "u": "triple_gpt", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 584, "s": [0.0, 0.6666666666666666, 1.0, 10]}
+{"q": 693, "w": "gold", "u": "passage", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 386, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 646, "w": "dense", "u": "passage", "a": "Angolan exclave of Cabinda", "em": 0.0, "f1": 0.15384615384615385, "pt": 576, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 646, "w": "dense", "u": "sentence", "a": "1998 FIFA World Cup", "em": 0.0, "f1": 0.15384615384615385, "pt": 585, "s": [0.0, 0.25, 0.0, 11]}
+{"q": 646, "w": "graph-gpt", "u": "passage", "a": "Russo-Turkish War of 1787\u201392", "em": 0.0, "f1": 0.14285714285714285, "pt": 576, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 646, "w": "graph-gpt", "u": "sentence", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.25, 0.0, 7]}
+{"q": 646, "w": "graph-gpt", "u": "triple_gpt", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.25, 0.0, 8]}
+{"q": 646, "w": "gold", "u": "passage", "a": "civil war", "em": 0.0, "f1": 0.18181818181818182, "pt": 463, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 24, "w": "dense", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 585, "s": [0.0, 0.25, 1.0, 3]}
+{"q": 24, "w": "dense", "u": "sentence", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 587, "s": [0.0, 0.5, 1.0, 9]}
+{"q": 24, "w": "graph-gpt", "u": "passage", "a": "C\u00e9sar Gaytan", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 24, "w": "graph-gpt", "u": "sentence", "a": "Giovanni Battista Caviglia", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 24, "w": "graph-gpt", "u": "triple_gpt", "a": "Prince Henry the Navigator", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 24, "w": "gold", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 396, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 750, "w": "dense", "u": "passage", "a": "LZW", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 750, "w": "dense", "u": "sentence", "a": "LZX", "em": 1.0, "f1": 1.0, "pt": 581, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 750, "w": "graph-gpt", "u": "passage", "a": "CAB.", "em": 0.0, "f1": 0.0, "pt": 557, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 750, "w": "graph-gpt", "u": "sentence", "a": "LZX", "em": 1.0, "f1": 1.0, "pt": 584, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 750, "w": "graph-gpt", "u": "triple_gpt", "a": "LZ77", "em": 0.0, "f1": 0.0, "pt": 582, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 750, "w": "gold", "u": "passage", "a": "LZX", "em": 1.0, "f1": 1.0, "pt": 568, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 657, "w": "dense", "u": "passage", "a": "2017-18 NHL season", "em": 0.0, "f1": 0.2857142857142857, "pt": 553, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 657, "w": "dense", "u": "sentence", "a": "October 3, 2017", "em": 0.0, "f1": 0.6666666666666666, "pt": 574, "s": [0.0, 0.5, 1.0, 10]}
+{"q": 657, "w": "graph-gpt", "u": "passage", "a": "2017-18 NHL season", "em": 0.0, "f1": 0.2857142857142857, "pt": 553, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 657, "w": "graph-gpt", "u": "sentence", "a": "2017\u201318 NHL season", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 657, "w": "graph-gpt", "u": "triple_gpt", "a": "October 4, 2017", "em": 1.0, "f1": 1.0, "pt": 574, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 657, "w": "gold", "u": "passage", "a": "October 4, 2017.", "em": 1.0, "f1": 1.0, "pt": 312, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 336, "w": "dense", "u": "passage", "a": "Texas", "em": 0.0, "f1": 0.0, "pt": 548, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 336, "w": "dense", "u": "sentence", "a": "California", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 336, "w": "graph-gpt", "u": "passage", "a": "Butte County, California", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 336, "w": "graph-gpt", "u": "sentence", "a": "Black Hills Gold Rush", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.0, 0.0, 7]}
+{"q": 336, "w": "graph-gpt", "u": "triple_gpt", "a": "Seattle", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 336, "w": "gold", "u": "passage", "a": "California", "em": 0.0, "f1": 0.0, "pt": 590, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 455, "w": "dense", "u": "passage", "a": "The Oregon Ducks have a duck mascot because they are based on Disney's Donald Duck character through a special license agreement.", "em": 0.0, "f1": 0.06896551724137931, "pt": 569, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 455, "w": "dense", "u": "sentence", "a": "Oregon Ducks", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 455, "w": "graph-gpt", "u": "passage", "a": "Beijing Shougang Ducks", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 455, "w": "graph-gpt", "u": "sentence", "a": "Oregon Ducks", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 455, "w": "graph-gpt", "u": "triple_gpt", "a": "Beijing", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 455, "w": "gold", "u": "passage", "a": "Miami Heat", "em": 0.0, "f1": 0.0, "pt": 304, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 348, "w": "dense", "u": "passage", "a": "Quraysh", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 348, "w": "dense", "u": "sentence", "a": "Kalb", "em": 1.0, "f1": 1.0, "pt": 579, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 348, "w": "graph-gpt", "u": "passage", "a": "Turkic", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.5, 0.0, 2]}
+{"q": 348, "w": "graph-gpt", "u": "sentence", "a": "Punjabi", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 348, "w": "graph-gpt", "u": "triple_gpt", "a": "Punjabi", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 348, "w": "gold", "u": "passage", "a": "Kalb", "em": 1.0, "f1": 1.0, "pt": 505, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 681, "w": "dense", "u": "passage", "a": "Germany", "em": 0.0, "f1": 0.6666666666666666, "pt": 547, "s": [0.0, 0.3333333333333333, 1.0, 6]}
+{"q": 681, "w": "dense", "u": "sentence", "a": "Germany", "em": 0.0, "f1": 0.6666666666666666, "pt": 579, "s": [0.0, 0.3333333333333333, 1.0, 9]}
+{"q": 681, "w": "graph-gpt", "u": "passage", "a": "East Germany", "em": 1.0, "f1": 1.0, "pt": 565, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 681, "w": "graph-gpt", "u": "sentence", "a": "Germany", "em": 0.0, "f1": 0.6666666666666666, "pt": 575, "s": [0.0, 0.3333333333333333, 1.0, 9]}
+{"q": 681, "w": "graph-gpt", "u": "triple_gpt", "a": "East Germany", "em": 1.0, "f1": 1.0, "pt": 579, "s": [0.0, 0.6666666666666666, 1.0, 16]}
+{"q": 681, "w": "gold", "u": "passage", "a": "East Germany", "em": 1.0, "f1": 1.0, "pt": 319, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 149, "w": "dense", "u": "passage", "a": "Islam", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.3333333333333333, 1.0, 3]}
+{"q": 149, "w": "dense", "u": "sentence", "a": "Hindu", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.3333333333333333, 1.0, 7]}
+{"q": 149, "w": "graph-gpt", "u": "passage", "a": "Hindu", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.3333333333333333, 1.0, 2]}
+{"q": 149, "w": "graph-gpt", "u": "sentence", "a": "Hindu", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 149, "w": "graph-gpt", "u": "triple_gpt", "a": "Hindu", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 149, "w": "gold", "u": "passage", "a": "Hindu", "em": 0.0, "f1": 0.0, "pt": 675, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 185, "w": "dense", "u": "passage", "a": "Universal Music Group", "em": 0.0, "f1": 0.6666666666666666, "pt": 565, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 185, "w": "dense", "u": "sentence", "a": "Universal Music Group", "em": 0.0, "f1": 0.6666666666666666, "pt": 572, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 185, "w": "graph-gpt", "u": "passage", "a": "Rodney Crowell", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 185, "w": "graph-gpt", "u": "sentence", "a": "Victory Records", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 185, "w": "graph-gpt", "u": "triple_gpt", "a": "Victory Records", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 185, "w": "gold", "u": "passage", "a": "Warner Bros. Records", "em": 0.0, "f1": 0.4, "pt": 451, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 743, "w": "dense", "u": "passage", "a": "2018", "em": 0.0, "f1": 0.0, "pt": 557, "s": [0.0, 0.0, 0.0, 2]}
+{"q": 743, "w": "dense", "u": "sentence", "a": "2018", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 743, "w": "graph-gpt", "u": "passage", "a": "2017", "em": 0.0, "f1": 0.5, "pt": 580, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 743, "w": "graph-gpt", "u": "sentence", "a": "1988", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 743, "w": "graph-gpt", "u": "triple_gpt", "a": "1933", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 743, "w": "gold", "u": "passage", "a": "2017 Major League Baseball All-Star Game", "em": 0.0, "f1": 0.2, "pt": 618, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 14, "w": "dense", "u": "passage", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 585, "s": [0.0, 0.3333333333333333, 1.0, 6]}
+{"q": 14, "w": "dense", "u": "sentence", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 588, "s": [0.0, 0.6666666666666666, 1.0, 11]}
+{"q": 14, "w": "graph-gpt", "u": "passage", "a": "251", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 14, "w": "graph-gpt", "u": "sentence", "a": "251", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 14, "w": "graph-gpt", "u": "triple_gpt", "a": "251", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 14, "w": "gold", "u": "passage", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 307, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 662, "w": "dense", "u": "passage", "a": "1465", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 662, "w": "dense", "u": "sentence", "a": "1644-1912", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.6666666666666666, 0.0, 10]}
+{"q": 662, "w": "graph-gpt", "u": "passage", "a": "1273 years", "em": 0.0, "f1": 0.4, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 662, "w": "graph-gpt", "u": "sentence", "a": "400 years", "em": 0.0, "f1": 0.8, "pt": 585, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 662, "w": "graph-gpt", "u": "triple_gpt", "a": "400 years", "em": 0.0, "f1": 0.8, "pt": 583, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 662, "w": "gold", "u": "passage", "a": "400 years", "em": 0.0, "f1": 0.8, "pt": 741, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 6, "w": "dense", "u": "passage", "a": "Colorado River (Texas)", "em": 0.0, "f1": 0.3333333333333333, "pt": 559, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 6, "w": "dense", "u": "sentence", "a": "Dead Horse Bay", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.25, 0.0, 9]}
+{"q": 6, "w": "graph-gpt", "u": "passage", "a": "Riverside Plaza", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 6, "w": "graph-gpt", "u": "sentence", "a": "Gulf of Mexico", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 6, "w": "graph-gpt", "u": "triple_gpt", "a": "Mexico Beach", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 6, "w": "gold", "u": "passage", "a": "Mississippi River", "em": 0.0, "f1": 0.8, "pt": 635, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 377, "w": "dense", "u": "passage", "a": "Moon River", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 377, "w": "dense", "u": "sentence", "a": "Danny Williams", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 377, "w": "graph-gpt", "u": "passage", "a": "Record of the Year and Song of the Year.", "em": 0.0, "f1": 0.0, "pt": 547, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 377, "w": "graph-gpt", "u": "sentence", "a": "Samuel E. Wright", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 377, "w": "graph-gpt", "u": "triple_gpt", "a": "Under the Sea", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 377, "w": "gold", "u": "passage", "a": "Moon River", "em": 0.0, "f1": 0.0, "pt": 361, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 104, "w": "dense", "u": "passage", "a": "1949", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 104, "w": "dense", "u": "sentence", "a": "1941", "em": 0.0, "f1": 0.6666666666666666, "pt": 592, "s": [0.0, 0.6666666666666666, 1.0, 10]}
+{"q": 104, "w": "graph-gpt", "u": "passage", "a": "August 1968", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 104, "w": "graph-gpt", "u": "sentence", "a": "August 1968", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 104, "w": "graph-gpt", "u": "triple_gpt", "a": "August 1968", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 104, "w": "gold", "u": "passage", "a": "December 1941", "em": 0.0, "f1": 0.5, "pt": 524, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 286, "w": "dense", "u": "passage", "a": "William Bross Lloyd", "em": 0.0, "f1": 0.0, "pt": 563, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 286, "w": "dense", "u": "sentence", "a": "William Bross Lloyd", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 286, "w": "graph-gpt", "u": "passage", "a": "Frederick Douglass", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 286, "w": "graph-gpt", "u": "sentence", "a": "William Bross Lloyd", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 286, "w": "graph-gpt", "u": "triple_gpt", "a": "Diana Watson", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 15]}
+{"q": 286, "w": "gold", "u": "passage", "a": "Edwin Lutyens", "em": 1.0, "f1": 1.0, "pt": 292, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 1, "w": "dense", "u": "passage", "a": "August", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 1, "w": "dense", "u": "sentence", "a": "June", "em": 0.0, "f1": 0.6666666666666666, "pt": 598, "s": [0.0, 0.3333333333333333, 1.0, 7]}
+{"q": 1, "w": "graph-gpt", "u": "passage", "a": "August 1968", "em": 0.0, "f1": 0.0, "pt": 597, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 1, "w": "graph-gpt", "u": "sentence", "a": "August 1968", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 1, "w": "graph-gpt", "u": "triple_gpt", "a": "August", "em": 0.0, "f1": 0.0, "pt": 599, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 1, "w": "gold", "u": "passage", "a": "June", "em": 0.0, "f1": 0.6666666666666666, "pt": 560, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 542, "w": "dense", "u": "passage", "a": "February 18, 2003", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 542, "w": "dense", "u": "sentence", "a": "February 18, 2003", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.25, 0.0, 12]}
+{"q": 542, "w": "graph-gpt", "u": "passage", "a": "August 19, 1954", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 542, "w": "graph-gpt", "u": "sentence", "a": "August 1954", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 542, "w": "graph-gpt", "u": "triple_gpt", "a": "August 15", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.5, 0.0, 14]}
+{"q": 542, "w": "gold", "u": "passage", "a": "May 4.", "em": 1.0, "f1": 1.0, "pt": 451, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 696, "w": "dense", "u": "passage", "a": "1947", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 696, "w": "dense", "u": "sentence", "a": "1962", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.0, 0.0, 10]}
+{"q": 696, "w": "graph-gpt", "u": "passage", "a": "1991", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 696, "w": "graph-gpt", "u": "sentence", "a": "8th century", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 696, "w": "graph-gpt", "u": "triple_gpt", "a": "8th century", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 0.0, 8]}
+{"q": 696, "w": "gold", "u": "passage", "a": "19th century", "em": 0.0, "f1": 0.0, "pt": 754, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 247, "w": "dense", "u": "passage", "a": "1994", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 247, "w": "dense", "u": "sentence", "a": "1946", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.0, 0.0, 9]}
+{"q": 247, "w": "graph-gpt", "u": "passage", "a": "2017", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 247, "w": "graph-gpt", "u": "sentence", "a": "1931", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 247, "w": "graph-gpt", "u": "triple_gpt", "a": "1931", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.0, 0.0, 6]}
+{"q": 247, "w": "gold", "u": "passage", "a": "2010 United States House of Representatives elections", "em": 0.0, "f1": 0.2222222222222222, "pt": 511, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 266, "w": "dense", "u": "passage", "a": "Gowran Castle", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 266, "w": "dense", "u": "sentence", "a": "Gowran Castle", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 266, "w": "graph-gpt", "u": "passage", "a": "Ben Castle", "em": 0.0, "f1": 0.0, "pt": 552, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 266, "w": "graph-gpt", "u": "sentence", "a": "Gowran Castle", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 266, "w": "graph-gpt", "u": "triple_gpt", "a": "Peterborough", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 16]}
+{"q": 266, "w": "gold", "u": "passage", "a": "Casa Loma", "em": 1.0, "f1": 1.0, "pt": 300, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 851, "w": "dense", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 575, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 851, "w": "dense", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 590, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 851, "w": "graph-gpt", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 551, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 851, "w": "graph-gpt", "u": "sentence", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 589, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 851, "w": "graph-gpt", "u": "triple_gpt", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 590, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 851, "w": "gold", "u": "passage", "a": "Latin", "em": 0.0, "f1": 0.6666666666666666, "pt": 535, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 685, "w": "dense", "u": "passage", "a": "105", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 685, "w": "dense", "u": "sentence", "a": "72", "em": 1.0, "f1": 1.0, "pt": 574, "s": [0.0, 0.5, 1.0, 8]}
+{"q": 685, "w": "graph-gpt", "u": "passage", "a": "1", "em": 0.0, "f1": 0.0, "pt": 528, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 685, "w": "graph-gpt", "u": "sentence", "a": "115", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 685, "w": "graph-gpt", "u": "triple_gpt", "a": "Okhrana", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 685, "w": "gold", "u": "passage", "a": "72", "em": 1.0, "f1": 1.0, "pt": 515, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 578, "w": "dense", "u": "passage", "a": "Phommathat", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 578, "w": "dense", "u": "sentence", "a": "Portuguese colonization", "em": 0.0, "f1": 0.2857142857142857, "pt": 591, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 578, "w": "graph-gpt", "u": "passage", "a": "The shortest possible answer based on the context provided is: Ajuran Empire", "em": 0.0, "f1": 0.0, "pt": 595, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 578, "w": "graph-gpt", "u": "sentence", "a": "Portuguese", "em": 0.0, "f1": 0.3333333333333333, "pt": 595, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 578, "w": "graph-gpt", "u": "triple_gpt", "a": "Thailand", "em": 0.0, "f1": 0.0, "pt": 593, "s": [0.0, 0.25, 0.0, 9]}
+{"q": 578, "w": "gold", "u": "passage", "a": "1613", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 891, "w": "dense", "u": "passage", "a": "87", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 891, "w": "dense", "u": "sentence", "a": "25,000", "em": 0.0, "f1": 0.8, "pt": 567, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 891, "w": "graph-gpt", "u": "passage", "a": "25,000", "em": 0.0, "f1": 0.8, "pt": 564, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 891, "w": "graph-gpt", "u": "sentence", "a": "25,000", "em": 0.0, "f1": 0.8, "pt": 570, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 891, "w": "graph-gpt", "u": "triple_gpt", "a": "25,000", "em": 0.0, "f1": 0.8, "pt": 568, "s": [0.0, 0.5, 1.0, 7]}
+{"q": 891, "w": "gold", "u": "passage", "a": "25,000", "em": 0.0, "f1": 0.8, "pt": 314, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 218, "w": "dense", "u": "passage", "a": "Estanislau da Silva", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 218, "w": "dense", "u": "sentence", "a": "Estanislau da Silva", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 218, "w": "graph-gpt", "u": "passage", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 218, "w": "graph-gpt", "u": "sentence", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 218, "w": "graph-gpt", "u": "triple_gpt", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 218, "w": "gold", "u": "passage", "a": "Susilo Bambang Yudhoyono", "em": 0.0, "f1": 0.0, "pt": 913, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 550, "w": "dense", "u": "passage", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 550, "w": "dense", "u": "sentence", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.3333333333333333, 0.0, 9]}
+{"q": 550, "w": "graph-gpt", "u": "passage", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 550, "w": "graph-gpt", "u": "sentence", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 550, "w": "graph-gpt", "u": "triple_gpt", "a": "North Korea", "em": 0.0, "f1": 0.0, "pt": 584, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 550, "w": "gold", "u": "passage", "a": "Korea", "em": 0.0, "f1": 0.0, "pt": 733, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 561, "w": "dense", "u": "passage", "a": "March 7, 1970", "em": 0.0, "f1": 0.0, "pt": 558, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 561, "w": "dense", "u": "sentence", "a": "June 15, 1973", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 561, "w": "graph-gpt", "u": "passage", "a": "1 January 1986", "em": 1.0, "f1": 1.0, "pt": 554, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 561, "w": "graph-gpt", "u": "sentence", "a": "20 January 2012", "em": 0.0, "f1": 0.3333333333333333, "pt": 568, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 561, "w": "graph-gpt", "u": "triple_gpt", "a": "20 January 2012", "em": 0.0, "f1": 0.3333333333333333, "pt": 570, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 561, "w": "gold", "u": "passage", "a": "1 January 1986", "em": 1.0, "f1": 1.0, "pt": 283, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 794, "w": "dense", "u": "passage", "a": "Danny Williams", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 7]}
+{"q": 794, "w": "dense", "u": "sentence", "a": "Danny Williams", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 794, "w": "graph-gpt", "u": "passage", "a": "Record of the Year", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 794, "w": "graph-gpt", "u": "sentence", "a": "Danny Williams (singer): Danny Williams (7 January 1942 -- 6 December 200", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 794, "w": "graph-gpt", "u": "triple_gpt", "a": "Danny Williams", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 794, "w": "gold", "u": "passage", "a": "Ondine", "em": 0.0, "f1": 0.18181818181818182, "pt": 358, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 675, "w": "dense", "u": "passage", "a": "George VI", "em": 0.0, "f1": 0.0, "pt": 557, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 675, "w": "dense", "u": "sentence", "a": "George VI", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.0, 0.0, 9]}
+{"q": 675, "w": "graph-gpt", "u": "passage", "a": "Prince Philip", "em": 0.0, "f1": 0.5, "pt": 563, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 675, "w": "graph-gpt", "u": "sentence", "a": "Philip Mountbatten", "em": 1.0, "f1": 1.0, "pt": 568, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 675, "w": "graph-gpt", "u": "triple_gpt", "a": "The spouse of the British queen was the White Queen.", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 675, "w": "gold", "u": "passage", "a": "Princess Elizabeth", "em": 0.0, "f1": 0.0, "pt": 331, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 655, "w": "dense", "u": "passage", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 557, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 655, "w": "dense", "u": "sentence", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 0.0, 8]}
+{"q": 655, "w": "graph-gpt", "u": "passage", "a": "South Central Coast", "em": 1.0, "f1": 1.0, "pt": 581, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 655, "w": "graph-gpt", "u": "sentence", "a": "Vietnam", "em": 0.0, "f1": 0.0, "pt": 584, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 655, "w": "graph-gpt", "u": "triple_gpt", "a": "Da Nang", "em": 0.0, "f1": 0.0, "pt": 585, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 655, "w": "gold", "u": "passage", "a": "Southeast", "em": 0.0, "f1": 0.0, "pt": 388, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 741, "w": "dense", "u": "passage", "a": "MSNBC", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 741, "w": "dense", "u": "sentence", "a": "NBC", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.6666666666666666, 0.0, 12]}
+{"q": 741, "w": "graph-gpt", "u": "passage", "a": "Comcast", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.6666666666666666, 0.0, 4]}
+{"q": 741, "w": "graph-gpt", "u": "sentence", "a": "NBC", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.6666666666666666, 0.0, 9]}
+{"q": 741, "w": "graph-gpt", "u": "triple_gpt", "a": "Comcast", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.6666666666666666, 0.0, 17]}
+{"q": 741, "w": "gold", "u": "passage", "a": "CBS", "em": 0.0, "f1": 0.0, "pt": 300, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 204, "w": "dense", "u": "passage", "a": "Houston Astros", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 204, "w": "dense", "u": "sentence", "a": "Houston Astros", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.25, 1.0, 7]}
+{"q": 204, "w": "graph-gpt", "u": "passage", "a": "582 feet (177 m)", "em": 0.0, "f1": 0.2857142857142857, "pt": 575, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 204, "w": "graph-gpt", "u": "sentence", "a": "Denver Zephyrs", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.25, 1.0, 4]}
+{"q": 204, "w": "graph-gpt", "u": "triple_gpt", "a": "Denver Zephyrs", "em": 0.0, "f1": 0.0, "pt": 588, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 204, "w": "gold", "u": "passage", "a": "Boston Red Sox", "em": 0.0, "f1": 0.0, "pt": 691, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 540, "w": "dense", "u": "passage", "a": "Ida Darling", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 540, "w": "dense", "u": "sentence", "a": "Blackadder II", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.0, 0.0, 14]}
+{"q": 540, "w": "graph-gpt", "u": "passage", "a": "Lena Horne", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 540, "w": "graph-gpt", "u": "sentence", "a": "Ida Darling", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 540, "w": "graph-gpt", "u": "triple_gpt", "a": "Theresa Merritt", "em": 0.0, "f1": 0.0, "pt": 586, "s": [0.0, 0.3333333333333333, 0.0, 18]}
+{"q": 540, "w": "gold", "u": "passage", "a": "Jenna Coleman", "em": 1.0, "f1": 1.0, "pt": 366, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 751, "w": "dense", "u": "passage", "a": "Sam Houston", "em": 0.0, "f1": 0.0, "pt": 559, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 751, "w": "dense", "u": "sentence", "a": "William B. Travis", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.5, 1.0, 10]}
+{"q": 751, "w": "graph-gpt", "u": "passage", "a": "Sam Houston", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 751, "w": "graph-gpt", "u": "sentence", "a": "Texian Army", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 751, "w": "graph-gpt", "u": "triple_gpt", "a": "Sam Houston", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 751, "w": "gold", "u": "passage", "a": "Sam Houston", "em": 0.0, "f1": 0.0, "pt": 349, "s": [0.0, 0.5, 1.0, 2]}
+{"q": 955, "w": "dense", "u": "passage", "a": "Bill Bergen", "em": 1.0, "f1": 1.0, "pt": 570, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 955, "w": "dense", "u": "sentence", "a": "Chicago Cubs", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.6666666666666666, 1.0, 9]}
+{"q": 955, "w": "graph-gpt", "u": "passage", "a": "Rob Deer", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 955, "w": "graph-gpt", "u": "sentence", "a": "Rob Deer", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 955, "w": "graph-gpt", "u": "triple_gpt", "a": "Shoeless Joe Jackson", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.6666666666666666, 1.0, 3]}
+{"q": 955, "w": "gold", "u": "passage", "a": "Seattle Mariners", "em": 0.0, "f1": 0.0, "pt": 544, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 815, "w": "dense", "u": "passage", "a": "Ali Vincent", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 815, "w": "dense", "u": "sentence", "a": "Ali Vincent", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.3333333333333333, 0.0, 14]}
+{"q": 815, "w": "graph-gpt", "u": "passage", "a": "Frank Tuttle", "em": 0.0, "f1": 0.0, "pt": 558, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 815, "w": "graph-gpt", "u": "sentence", "a": "Frank Tuttle", "em": 0.0, "f1": 0.0, "pt": 592, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 815, "w": "graph-gpt", "u": "triple_gpt", "a": "Frank Tuttle", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.3333333333333333, 0.0, 5]}
+{"q": 815, "w": "gold", "u": "passage", "a": "Walter Sabo", "em": 1.0, "f1": 1.0, "pt": 572, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 135, "w": "dense", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 578, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 135, "w": "dense", "u": "sentence", "a": "Scottish Football Association = SFA", "em": 0.0, "f1": 0.4444444444444444, "pt": 571, "s": [0.0, 0.5, 1.0, 10]}
+{"q": 135, "w": "graph-gpt", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 576, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 135, "w": "graph-gpt", "u": "sentence", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 577, "s": [0.0, 0.5, 1.0, 7]}
+{"q": 135, "w": "graph-gpt", "u": "triple_gpt", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 575, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 135, "w": "gold", "u": "passage", "a": "FIFA", "em": 1.0, "f1": 1.0, "pt": 285, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 740, "w": "dense", "u": "passage", "a": "May 14, 1963", "em": 0.0, "f1": 0.0, "pt": 562, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 740, "w": "dense", "u": "sentence", "a": "326 BC", "em": 0.0, "f1": 0.5, "pt": 569, "s": [0.0, 0.5, 0.0, 8]}
+{"q": 740, "w": "graph-gpt", "u": "passage", "a": "May 14, 1963", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 740, "w": "graph-gpt", "u": "sentence", "a": "1963", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 740, "w": "graph-gpt", "u": "triple_gpt", "a": "1957", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 10]}
+{"q": 740, "w": "gold", "u": "passage", "a": "326 BC", "em": 0.0, "f1": 0.5, "pt": 463, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 708, "w": "dense", "u": "passage", "a": "1931", "em": 0.0, "f1": 0.0, "pt": 560, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 708, "w": "dense", "u": "sentence", "a": "1980s", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.3333333333333333, 0.0, 11]}
+{"q": 708, "w": "graph-gpt", "u": "passage", "a": "1980s", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 708, "w": "graph-gpt", "u": "sentence", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 581, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 708, "w": "graph-gpt", "u": "triple_gpt", "a": "1980s", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 708, "w": "gold", "u": "passage", "a": "1981", "em": 1.0, "f1": 1.0, "pt": 647, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 825, "w": "dense", "u": "passage", "a": "The Real Housewives of New York City", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 825, "w": "dense", "u": "sentence", "a": "The Real Housewives of New York City", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.6666666666666666, 1.0, 11]}
+{"q": 825, "w": "graph-gpt", "u": "passage", "a": "The Real Housewives of New York City: The Real Housewives of New York City started on March 4,", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 825, "w": "graph-gpt", "u": "sentence", "a": "March 4, 2008", "em": 0.0, "f1": 0.3333333333333333, "pt": 579, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 825, "w": "graph-gpt", "u": "triple_gpt", "a": "The Real Housewives of New York City", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.6666666666666666, 1.0, 6]}
+{"q": 825, "w": "gold", "u": "passage", "a": "October 7, 2008", "em": 1.0, "f1": 1.0, "pt": 366, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 842, "w": "dense", "u": "passage", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 572, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 842, "w": "dense", "u": "sentence", "a": "13 September 1941", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 842, "w": "graph-gpt", "u": "passage", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 550, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 842, "w": "graph-gpt", "u": "sentence", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 842, "w": "graph-gpt", "u": "triple_gpt", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 576, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 842, "w": "gold", "u": "passage", "a": "2005", "em": 1.0, "f1": 1.0, "pt": 228, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 881, "w": "dense", "u": "passage", "a": "NFL (video game)", "em": 0.0, "f1": 0.0, "pt": 585, "s": [0.0, 0.25, 1.0, 5]}
+{"q": 881, "w": "dense", "u": "sentence", "a": "NFL Blitz", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.25, 1.0, 12]}
+{"q": 881, "w": "graph-gpt", "u": "passage", "a": "NRL", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.25, 1.0, 5]}
+{"q": 881, "w": "graph-gpt", "u": "sentence", "a": "NES.", "em": 1.0, "f1": 1.0, "pt": 589, "s": [0.0, 0.25, 1.0, 7]}
+{"q": 881, "w": "graph-gpt", "u": "triple_gpt", "a": "NFL on NES", "em": 0.0, "f1": 0.5, "pt": 588, "s": [0.0, 0.25, 1.0, 11]}
+{"q": 881, "w": "gold", "u": "passage", "a": "NES", "em": 1.0, "f1": 1.0, "pt": 670, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 383, "w": "dense", "u": "passage", "a": "Larry Norman", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 383, "w": "dense", "u": "sentence", "a": "Bob Shad", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 13]}
+{"q": 383, "w": "graph-gpt", "u": "passage", "a": "Steve Stevens", "em": 0.0, "f1": 0.0, "pt": 554, "s": [0.0, 0.6666666666666666, 0.0, 6]}
+{"q": 383, "w": "graph-gpt", "u": "sentence", "a": "Graeme Goodall", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.3333333333333333, 0.0, 7]}
+{"q": 383, "w": "graph-gpt", "u": "triple_gpt", "a": "Victory Records", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.6666666666666666, 0.0, 7]}
+{"q": 383, "w": "gold", "u": "passage", "a": "Warner Bros. Records", "em": 0.0, "f1": 0.4, "pt": 340, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 729, "w": "dense", "u": "passage", "a": "2013", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 729, "w": "dense", "u": "sentence", "a": "2012", "em": 0.0, "f1": 0.2857142857142857, "pt": 582, "s": [0.0, 0.6666666666666666, 1.0, 8]}
+{"q": 729, "w": "graph-gpt", "u": "passage", "a": "2012", "em": 0.0, "f1": 0.2857142857142857, "pt": 559, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 729, "w": "graph-gpt", "u": "sentence", "a": "2012", "em": 0.0, "f1": 0.2857142857142857, "pt": 586, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 729, "w": "graph-gpt", "u": "triple_gpt", "a": "2010", "em": 0.0, "f1": 0.0, "pt": 581, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 729, "w": "gold", "u": "passage", "a": "2012", "em": 0.0, "f1": 0.2857142857142857, "pt": 462, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 283, "w": "dense", "u": "passage", "a": "5am", "em": 1.0, "f1": 1.0, "pt": 561, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 283, "w": "dense", "u": "sentence", "a": "5am", "em": 1.0, "f1": 1.0, "pt": 578, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 283, "w": "graph-gpt", "u": "passage", "a": "5am", "em": 1.0, "f1": 1.0, "pt": 552, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 283, "w": "graph-gpt", "u": "sentence", "a": "5am", "em": 1.0, "f1": 1.0, "pt": 579, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 283, "w": "graph-gpt", "u": "triple_gpt", "a": "5am and 1am", "em": 0.0, "f1": 0.5, "pt": 574, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 283, "w": "gold", "u": "passage", "a": "5am", "em": 1.0, "f1": 1.0, "pt": 194, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 587, "w": "dense", "u": "passage", "a": "Ludwig von Mises", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 587, "w": "dense", "u": "sentence", "a": "Austrian government", "em": 1.0, "f1": 1.0, "pt": 575, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 587, "w": "graph-gpt", "u": "passage", "a": "Ludwig von Mises", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 587, "w": "graph-gpt", "u": "sentence", "a": "Ludwig von Mises", "em": 0.0, "f1": 0.0, "pt": 577, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 587, "w": "graph-gpt", "u": "triple_gpt", "a": "University of Vienna", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 587, "w": "gold", "u": "passage", "a": "Ludwig von Mises", "em": 0.0, "f1": 0.0, "pt": 393, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 560, "w": "dense", "u": "passage", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 561, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 560, "w": "dense", "u": "sentence", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 570, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 560, "w": "graph-gpt", "u": "passage", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 566, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 560, "w": "graph-gpt", "u": "sentence", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 560, "w": "graph-gpt", "u": "triple_gpt", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 567, "s": [0.0, 0.5, 0.0, 16]}
+{"q": 560, "w": "gold", "u": "passage", "a": "1612", "em": 0.0, "f1": 0.0, "pt": 407, "s": [0.0, 0.5, 0.0, 2]}
+{"q": 200, "w": "dense", "u": "passage", "a": "Western Catalan and Balearic", "em": 0.0, "f1": 0.5, "pt": 574, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 200, "w": "dense", "u": "sentence", "a": "Western Catalan, Valencian", "em": 0.0, "f1": 0.5714285714285714, "pt": 577, "s": [1.0, 1.0, 1.0, 10]}
+{"q": 200, "w": "graph-gpt", "u": "passage", "a": "Western Catalan", "em": 0.0, "f1": 0.3333333333333333, "pt": 544, "s": [0.0, 0.5, 1.0, 6]}
+{"q": 200, "w": "graph-gpt", "u": "sentence", "a": "Western Catalan", "em": 0.0, "f1": 0.3333333333333333, "pt": 576, "s": [0.0, 0.5, 1.0, 7]}
+{"q": 200, "w": "graph-gpt", "u": "triple_gpt", "a": "Eastern block", "em": 0.0, "f1": 0.0, "pt": 575, "s": [0.0, 0.0, 0.0, 8]}
+{"q": 200, "w": "gold", "u": "passage", "a": "Western Catalan", "em": 0.0, "f1": 0.3333333333333333, "pt": 177, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 974, "w": "dense", "u": "passage", "a": "Super Play Action Football", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 974, "w": "dense", "u": "sentence", "a": "5", "em": 0.0, "f1": 0.0, "pt": 587, "s": [0.0, 0.75, 1.0, 9]}
+{"q": 974, "w": "graph-gpt", "u": "passage", "a": "3", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.25, 0.0, 3]}
+{"q": 974, "w": "graph-gpt", "u": "sentence", "a": "3", "em": 0.0, "f1": 0.0, "pt": 591, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 974, "w": "graph-gpt", "u": "triple_gpt", "a": "20", "em": 0.0, "f1": 0.0, "pt": 589, "s": [0.0, 0.0, 0.0, 4]}
+{"q": 974, "w": "gold", "u": "passage", "a": "5", "em": 0.0, "f1": 0.0, "pt": 669, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 122, "w": "dense", "u": "passage", "a": "150 mA", "em": 0.0, "f1": 0.0, "pt": 552, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 122, "w": "dense", "u": "sentence", "a": "500 mA", "em": 0.0, "f1": 0.0, "pt": 578, "s": [1.0, 1.0, 1.0, 8]}
+{"q": 122, "w": "graph-gpt", "u": "passage", "a": "150 mA", "em": 0.0, "f1": 0.0, "pt": 571, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 122, "w": "graph-gpt", "u": "sentence", "a": "900 mA", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 122, "w": "graph-gpt", "u": "triple_gpt", "a": "USB 3.0", "em": 0.0, "f1": 0.0, "pt": 579, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 122, "w": "gold", "u": "passage", "a": "USB 3.0", "em": 0.0, "f1": 0.0, "pt": 357, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 51, "w": "dense", "u": "passage", "a": "Indiana", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.25, 0.0, 4]}
+{"q": 51, "w": "dense", "u": "sentence", "a": "Justice", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 0.0, 13]}
+{"q": 51, "w": "graph-gpt", "u": "passage", "a": "Real Madrid", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 51, "w": "graph-gpt", "u": "sentence", "a": "Barcelona", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 51, "w": "graph-gpt", "u": "triple_gpt", "a": "Real Madrid", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 51, "w": "gold", "u": "passage", "a": "Mario Andretti", "em": 1.0, "f1": 1.0, "pt": 592, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 669, "w": "dense", "u": "passage", "a": "1886-1888", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.6666666666666666, 0.0, 5]}
+{"q": 669, "w": "dense", "u": "sentence", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 578, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 669, "w": "graph-gpt", "u": "passage", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 572, "s": [0.0, 0.6666666666666666, 1.0, 5]}
+{"q": 669, "w": "graph-gpt", "u": "sentence", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 580, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 669, "w": "graph-gpt", "u": "triple_gpt", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 582, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 669, "w": "gold", "u": "passage", "a": "15th century", "em": 1.0, "f1": 1.0, "pt": 366, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 917, "w": "dense", "u": "passage", "a": "1940", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 917, "w": "dense", "u": "sentence", "a": "1939", "em": 0.0, "f1": 0.0, "pt": 594, "s": [0.0, 0.0, 0.0, 8]}
+{"q": 917, "w": "graph-gpt", "u": "passage", "a": "1940", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 917, "w": "graph-gpt", "u": "sentence", "a": "1991", "em": 0.0, "f1": 0.0, "pt": 595, "s": [0.0, 0.0, 0.0, 5]}
+{"q": 917, "w": "graph-gpt", "u": "triple_gpt", "a": "1939", "em": 0.0, "f1": 0.0, "pt": 590, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 917, "w": "gold", "u": "passage", "a": "1948", "em": 1.0, "f1": 1.0, "pt": 457, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 951, "w": "dense", "u": "passage", "a": "Shell", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 951, "w": "dense", "u": "sentence", "a": "Carnival Splendor: \"Carnival Splendor\" is widely known for the November 2010", "em": 0.0, "f1": 0.09090909090909091, "pt": 575, "s": [0.0, 0.5, 0.0, 12]}
+{"q": 951, "w": "graph-gpt", "u": "passage", "a": "Shell", "em": 0.0, "f1": 0.0, "pt": 569, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 951, "w": "graph-gpt", "u": "sentence", "a": "divesting from downstream business", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 951, "w": "graph-gpt", "u": "triple_gpt", "a": "Royal Dutch Shell", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.5, 1.0, 9]}
+{"q": 951, "w": "gold", "u": "passage", "a": "Announcing the sale of Shell's gas stations and the heavy vehicle fuel supply networks in Finland and Sweden, along with a", "em": 0.0, "f1": 0.1935483870967742, "pt": 331, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 183, "w": "dense", "u": "passage", "a": "Gulf of Aqaba", "em": 0.0, "f1": 0.2857142857142857, "pt": 544, "s": [0.0, 0.0, 0.0, 3]}
+{"q": 183, "w": "dense", "u": "sentence", "a": "Saudi Arabia", "em": 1.0, "f1": 1.0, "pt": 570, "s": [0.0, 0.3333333333333333, 1.0, 5]}
+{"q": 183, "w": "graph-gpt", "u": "passage", "a": "Near East", "em": 0.0, "f1": 0.0, "pt": 540, "s": [0.0, 0.0, 1.0, 2]}
+{"q": 183, "w": "graph-gpt", "u": "sentence", "a": "Lebanon", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 183, "w": "graph-gpt", "u": "triple_gpt", "a": "Middle East", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 183, "w": "gold", "u": "passage", "a": "Persian Gulf", "em": 0.0, "f1": 0.0, "pt": 806, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 900, "w": "dense", "u": "passage", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 567, "s": [0.0, 0.6666666666666666, 1.0, 4]}
+{"q": 900, "w": "dense", "u": "sentence", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 574, "s": [0.0, 0.6666666666666666, 1.0, 9]}
+{"q": 900, "w": "graph-gpt", "u": "passage", "a": "1963", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.3333333333333333, 0.0, 2]}
+{"q": 900, "w": "graph-gpt", "u": "sentence", "a": "1963", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 900, "w": "graph-gpt", "u": "triple_gpt", "a": "1963", "em": 0.0, "f1": 0.0, "pt": 577, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 900, "w": "gold", "u": "passage", "a": "1952", "em": 1.0, "f1": 1.0, "pt": 543, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 166, "w": "dense", "u": "passage", "a": "1894", "em": 0.0, "f1": 0.0, "pt": 555, "s": [0.0, 0.3333333333333333, 0.0, 4]}
+{"q": 166, "w": "dense", "u": "sentence", "a": "1959", "em": 0.0, "f1": 0.0, "pt": 579, "s": [0.0, 0.3333333333333333, 0.0, 8]}
+{"q": 166, "w": "graph-gpt", "u": "passage", "a": "1866", "em": 0.0, "f1": 0.0, "pt": 580, "s": [0.0, 0.3333333333333333, 0.0, 3]}
+{"q": 166, "w": "graph-gpt", "u": "sentence", "a": "1959", "em": 0.0, "f1": 0.0, "pt": 583, "s": [0.0, 0.3333333333333333, 0.0, 6]}
+{"q": 166, "w": "graph-gpt", "u": "triple_gpt", "a": "1963", "em": 0.0, "f1": 0.0, "pt": 578, "s": [0.0, 0.3333333333333333, 0.0, 12]}
+{"q": 166, "w": "gold", "u": "passage", "a": "11 February 1929", "em": 1.0, "f1": 1.0, "pt": 437, "s": [1.0, 1.0, 1.0, 3]}
+{"q": 347, "w": "dense", "u": "passage", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 347, "w": "dense", "u": "sentence", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 347, "w": "graph-gpt", "u": "passage", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 565, "s": [1.0, 1.0, 1.0, 5]}
+{"q": 347, "w": "graph-gpt", "u": "sentence", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 576, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 347, "w": "graph-gpt", "u": "triple_gpt", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 347, "w": "gold", "u": "passage", "a": "1929", "em": 0.0, "f1": 0.0, "pt": 317, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 756, "w": "dense", "u": "passage", "a": "Hampshire", "em": 0.0, "f1": 0.0, "pt": 564, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 756, "w": "dense", "u": "sentence", "a": "New South Wales", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 756, "w": "graph-gpt", "u": "passage", "a": "Russia", "em": 0.0, "f1": 0.0, "pt": 558, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 756, "w": "graph-gpt", "u": "sentence", "a": "New South Wales", "em": 0.0, "f1": 0.0, "pt": 571, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 756, "w": "graph-gpt", "u": "triple_gpt", "a": "Newfoundland and Labrador", "em": 0.0, "f1": 0.0, "pt": 574, "s": [0.0, 0.5, 0.0, 25]}
+{"q": 756, "w": "gold", "u": "passage", "a": "Yaroslavl Oblast", "em": 1.0, "f1": 1.0, "pt": 219, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 591, "w": "dense", "u": "passage", "a": "1", "em": 0.0, "f1": 0.0, "pt": 565, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 591, "w": "dense", "u": "sentence", "a": "2,500", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 11]}
+{"q": 591, "w": "graph-gpt", "u": "passage", "a": "14,000", "em": 0.0, "f1": 0.0, "pt": 568, "s": [1.0, 1.0, 1.0, 6]}
+{"q": 591, "w": "graph-gpt", "u": "sentence", "a": "2,500", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 591, "w": "graph-gpt", "u": "triple_gpt", "a": "11,900", "em": 1.0, "f1": 1.0, "pt": 570, "s": [1.0, 1.0, 1.0, 22]}
+{"q": 591, "w": "gold", "u": "passage", "a": "11,900", "em": 1.0, "f1": 1.0, "pt": 220, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 345, "w": "dense", "u": "passage", "a": "Kathmandu", "em": 0.0, "f1": 0.0, "pt": 569, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 345, "w": "dense", "u": "sentence", "a": "Tirnovadjik", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 14]}
+{"q": 345, "w": "graph-gpt", "u": "passage", "a": "Bulgaria", "em": 0.0, "f1": 0.0, "pt": 550, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 345, "w": "graph-gpt", "u": "sentence", "a": "Malko Tarnovo Municipality", "em": 1.0, "f1": 1.0, "pt": 574, "s": [1.0, 1.0, 1.0, 11]}
+{"q": 345, "w": "graph-gpt", "u": "triple_gpt", "a": "Burgas", "em": 0.0, "f1": 0.0, "pt": 574, "s": [1.0, 1.0, 1.0, 12]}
+{"q": 345, "w": "gold", "u": "passage", "a": "Bulgaria", "em": 0.0, "f1": 0.0, "pt": 194, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 454, "w": "dense", "u": "passage", "a": "2008", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 454, "w": "dense", "u": "sentence", "a": "2013", "em": 0.0, "f1": 0.0, "pt": 573, "s": [1.0, 1.0, 1.0, 7]}
+{"q": 454, "w": "graph-gpt", "u": "passage", "a": "May 28, 2013", "em": 0.0, "f1": 0.0, "pt": 552, "s": [0.0, 0.5, 0.0, 4]}
+{"q": 454, "w": "graph-gpt", "u": "sentence", "a": "May 28, 2013", "em": 0.0, "f1": 0.0, "pt": 572, "s": [0.0, 0.5, 0.0, 5]}
+{"q": 454, "w": "graph-gpt", "u": "triple_gpt", "a": "2013", "em": 0.0, "f1": 0.0, "pt": 573, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 454, "w": "gold", "u": "passage", "a": "2011", "em": 0.0, "f1": 0.5, "pt": 245, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 97, "w": "dense", "u": "passage", "a": "Michelle Phillips", "em": 0.0, "f1": 0.5, "pt": 565, "s": [0.0, 0.5, 0.0, 6]}
+{"q": 97, "w": "dense", "u": "sentence", "a": "Tanya Savicheva", "em": 0.0, "f1": 0.0, "pt": 568, "s": [0.0, 0.5, 0.0, 9]}
+{"q": 97, "w": "graph-gpt", "u": "passage", "a": "Michelle Phillips", "em": 0.0, "f1": 0.5, "pt": 538, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 97, "w": "graph-gpt", "u": "sentence", "a": "Michelle Phillips", "em": 0.0, "f1": 0.5, "pt": 568, "s": [0.0, 0.5, 0.0, 3]}
+{"q": 97, "w": "graph-gpt", "u": "triple_gpt", "a": "Michelle Phillips", "em": 0.0, "f1": 0.5, "pt": 568, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 97, "w": "gold", "u": "passage", "a": "Michelle Phillips", "em": 0.0, "f1": 0.5, "pt": 185, "s": [1.0, 1.0, 1.0, 2]}
+{"q": 258, "w": "dense", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 581, "s": [0.0, 0.25, 1.0, 5]}
+{"q": 258, "w": "dense", "u": "sentence", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 578, "s": [0.0, 0.5, 1.0, 9]}
+{"q": 258, "w": "graph-gpt", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 557, "s": [0.0, 0.5, 1.0, 5]}
+{"q": 258, "w": "graph-gpt", "u": "sentence", "a": "Prince Henry the Navigator", "em": 0.0, "f1": 0.0, "pt": 576, "s": [0.0, 0.25, 0.0, 5]}
+{"q": 258, "w": "graph-gpt", "u": "triple_gpt", "a": "Prince Henry the Navigator", "em": 0.0, "f1": 0.0, "pt": 582, "s": [0.0, 0.25, 0.0, 6]}
+{"q": 258, "w": "gold", "u": "passage", "a": "Sebastian Cabot", "em": 1.0, "f1": 1.0, "pt": 454, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 37, "w": "dense", "u": "passage", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 587, "s": [1.0, 1.0, 1.0, 4]}
+{"q": 37, "w": "dense", "u": "sentence", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 585, "s": [1.0, 1.0, 1.0, 9]}
+{"q": 37, "w": "graph-gpt", "u": "passage", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 538, "s": [0.0, 0.5, 1.0, 3]}
+{"q": 37, "w": "graph-gpt", "u": "sentence", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 585, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 37, "w": "graph-gpt", "u": "triple_gpt", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 586, "s": [0.0, 0.5, 1.0, 4]}
+{"q": 37, "w": "gold", "u": "passage", "a": "PowerShare", "em": 1.0, "f1": 1.0, "pt": 380, "s": [1.0, 1.0, 1.0, 2]}
