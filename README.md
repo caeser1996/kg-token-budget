@@ -11,7 +11,7 @@ A hop counts as covered only if its answer appears in text that came from that h
 
 ## Status
 
-Work in progress. The fidelity results below are complete; the retrieval and reader experiments are still running.
+Work in progress. The MuSiQue retrieval results are complete; 2WikiMultiHopQA, HotpotQA and the question-answering test are still running.
 
 ## Fidelity of extracted triples (MuSiQue, 11,656 passages, 1,000 questions)
 
@@ -23,6 +23,21 @@ Work in progress. The fidelity results below are complete; the retrieval and rea
 | Triples, Llama-3.3-70B | 1,516,726 | 85.8% | 64.0% |
 
 Preservation is a normalised exact string match, so a fact that a triple paraphrases counts as lost. Tokens are counted with the Qwen2.5 tokenizer.
+
+## Retrieval at equal budgets (MuSiQue, 700 test questions)
+
+Share of questions with every hop covered, by maximum context tokens:
+
+| Where to look | What to send | 128 | 256 | 512 | 1024 | 2048 |
+|---|---|---|---|---|---|---|
+| Dense | Passages | 0.6% | 5.0% | 12.9% | 20.9% | 30.3% |
+| Dense | Sentences | 5.7% | 11.1% | 21.6% | 28.6% | 35.1% |
+| Dense | Triples | 5.0% | 10.4% | 15.6% | 21.1% | 27.7% |
+| Graph | Passages | 1.7% | 10.9% | 25.1% | 36.0% | 48.3% |
+| Graph | Sentences | 3.6% | 13.7% | 25.0% | 36.6% | 46.9% |
+| Graph | Triples | 3.9% | 12.4% | 22.9% | 31.1% | 39.1% |
+
+Graph and triples: GPT-4o-mini extraction. All configurations are in `results/retrieval_musique.txt`, and paired bootstrap intervals in `results/contrasts_musique.txt`.
 
 ## Reproduce
 

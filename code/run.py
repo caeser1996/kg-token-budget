@@ -1,5 +1,5 @@
 """Factorial evaluation: WHERE to look (dense | graph) x WHAT to send (passage | sentence | triple) at equal token budgets."""
-import sys,pickle,re,string,json,numpy as np,scipy.sparse as sp
+import sys,os,pickle,re,string,json,numpy as np,scipy.sparse as sp
 BUD=[128,256,512,1024,2048]
 def norm(s):
     s=s.lower();s=''.join(c if c not in string.punctuation else ' ' for c in s);s=re.sub(r'\b(a|an|the)\b',' ',s);return ' '.join(s.split())
@@ -7,6 +7,8 @@ def has(a,ctx): return f' {a} ' in f' {ctx} '
 class DS:
     def __init__(z,ds):
         d=pickle.load(open(f'work/{ds}.pkl','rb'));z.name=ds;z.__dict__.update(d)
+        
+        if os.environ.get('PARTIAL'): z.U={u:v for u,v in z.U.items() if os.path.exists(f'work/emb/{ds}_{u}.npy')}
         z.E={u:np.load(f'work/emb/{ds}_{u}.npy') for u in z.U};z.qE=np.load(f'work/emb/{ds}_query.npy')
         z.own={u:np.array(v[1]) for u,v in z.U.items()};z.tk={u:np.array(t) for u,t in z.T.items()}
         z.N=len(z.P);z.by={}
@@ -46,25 +48,25 @@ class DS:
         df=np.zeros(n);X=A[:N];df=np.maximum(np.asarray((X>0).sum(0)).ravel(),1);z.df=df
         d=np.asarray(A.sum(0)).ravel();d[d==0]=1
         return (A@sp.diags(1/d)).tocsr().astype('f4')
-    def ppr(z,M,kg,damp=.5,kt=5,wp=.05,it=25):
+    def ppr(z,M,kg,damp=.5,kt=5,wp=.05,it=25,qs=None):
         """HippoRAG-2-style: seeds = entities of top-kt triples (or top-passage entities) + all passages weighted by wp."""
-        N=z.N;n=M.shape[0];S=np.zeros((n,len(z.Q)),'f4');PS=z.qE@z.E['passage'].T
-        for q in range(len(z.Q)):
-            ps=PS[q];mm=(ps-ps.min())/(ps.max()-ps.min())
+        N=z.N;n=M.shape[0];qs=np.arange(len(z.Q)) if qs is None else qs;S=np.zeros((n,len(qs)),'f4')
+        for c,q in enumerate(qs):
+            ps=z.E['passage']@z.qE[q];mm=(ps-ps.min())/(ps.max()-ps.min())
             if kg=='title':
                 top=np.argsort(-ps)[:kt]
                 for p in top:
                     for k in M[:,p].indices:
-                        if k>=N: S[k,q]+=mm[p]/z.df[k]
+                        if k>=N: S[k,c]+=mm[p]/z.df[k]
             else:
                 ts=z.qE[q]@z.E['triple_'+kg].T;top=np.argpartition(-ts,kt)[:kt];cnt={}
                 for t in top:
                     for k in z.tent[t]: cnt.setdefault(k,[]).append(ts[t])
-                for k,v in cnt.items(): S[k,q]=np.mean(v)/z.df[k]
-            S[:N,q]=mm*wp
+                for k,v in cnt.items(): S[k,c]=np.mean(v)/z.df[k]
+            S[:N,c]=mm*wp
         S/=S.sum(0,keepdims=True);X=S.copy()
         for _ in range(it): X=damp*(M@X)+(1-damp)*S
-        return X[:N].T
+        R=np.zeros((len(z.Q),N),'f4');R[qs]=X[:N].T;return R
 def zs(x): return (x-x.mean())/(x.std()+1e-9)
 def order(z,q,P,u,lam,pool=100):
     """rank units of type u: z(unit sim)+lam*z(passage score), within the top-`pool` passages under P. lam=None: rank passages."""
