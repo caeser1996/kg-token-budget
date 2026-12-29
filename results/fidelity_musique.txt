@@ -1,0 +1,4 @@
+passage tokens 1415016 ratio total 1.000 median 1.000 frac>1 0.000 hop-ceiling 0.9936 chain-ceiling 0.9830 tok/unit 121.4
+sentence tokens 1590833 ratio total 1.124 median 1.109 frac>1 0.896 hop-ceiling 0.9777 chain-ceiling 0.9410 tok/unit 37.1
+triple_gpt tokens 1454877 ratio total 1.028 median 1.114 frac>1 0.633 hop-ceiling 0.9026 chain-ceiling 0.7560 tok/unit 11.4
+triple_llama tokens 1516726 ratio total 1.072 median 1.167 frac>1 0.658 hop-ceiling 0.8580 chain-ceiling 0.6400 tok/unit 10.5
